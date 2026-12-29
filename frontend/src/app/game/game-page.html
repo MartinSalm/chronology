@@ -1,0 +1,54 @@
+@if (errorKey(); as key) {
+  <p class="error" role="alert">{{ key | translate }}</p>
+}
+
+@if (game(); as currentGame) {
+  @if (currentGame.reveal; as revealedCards) {
+    <section class="outcome">
+      <h2>{{ 'game.solvedTitle' | translate }}</h2>
+      <p>
+        {{
+          (currentGame.tries.length === 1 ? 'game.solvedOne' : 'game.solved')
+            | translate: { count: currentGame.tries.length }
+        }}
+      </p>
+      <button type="button" (click)="share(currentGame)">
+        {{ (copied() ? 'game.copied' : 'game.copy') | translate }}
+      </button>
+    </section>
+
+    @if (!currentGame.nickname) {
+      <form class="score" (submit)="publishScore($event, currentGame, nickname.value)">
+        <label for="nickname">{{ 'game.nickname' | translate }}</label>
+        <div>
+          <input #nickname id="nickname" type="text" required maxlength="20" pattern=".*\S.*" />
+          <button type="submit" class="primary" [disabled]="busy()">
+            {{ 'game.add' | translate }}
+          </button>
+        </div>
+      </form>
+    }
+
+    <app-reveal [cards]="revealedCards" />
+  } @else {
+    <p class="tries">
+      {{ 'game.tryNumber' | translate: { current: currentGame.tries.length + 1 } }}
+    </p>
+    <app-card-list
+      [cards]="currentGame.cards"
+      [disabled]="busy()"
+      (tried)="submitTry(currentGame, $event)"
+    />
+  }
+
+  <app-leaderboard class="leaderboard" [entries]="leaderboard()" />
+} @else if (!loading()) {
+  <section class="intro">
+    <h2>{{ 'intro.title' | translate }}</h2>
+    <p>{{ 'intro.text' | translate }}</p>
+    <button class="primary" type="button" [disabled]="busy()" (click)="start()">
+      {{ 'intro.start' | translate }}
+    </button>
+    <app-leaderboard class="leaderboard" [entries]="leaderboard()" />
+  </section>
+}
