@@ -1,0 +1,21 @@
+- id: old-a
+  year: 1291
+  month: 8
+  day: 1
+  category: history
+  source: https://example.org/old-a
+  title: { fr: "Ancien A", de: "Alt A", it: "Antico A", en: "Old A" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: old-b
+  year: 1515
+  category: history
+  source: https://example.org/old-b
+  title: { fr: "Ancien B", de: "Alt B", it: "Antico B", en: "Old B" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: modern-a
+  year: 1848
+  month: 9
+  category: politics
+  source: https://example.org/modern-a
+  title: { fr: "Moderne A", de: "Modern A", it: "Moderno A", en: "Modern A" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }

@@ -1,0 +1,69 @@
+# The events of the game. Every date comes from the page named in source.
+# Titles never contain the year: the player has to find it.
+
+- id: federal-charter
+  year: 1291
+  month: 8
+  category: history
+  source: https://fr.wikipedia.org/wiki/Pacte_f%C3%A9d%C3%A9ral
+  title:
+    fr: "Le Pacte fédéral d'Uri, Schwytz et Unterwald"
+    de: "Der Bundesbrief von Uri, Schwyz und Unterwalden"
+    it: "Il Patto federale di Uri, Svitto e Untervaldo"
+    en: "The Federal Charter of Uri, Schwyz and Unterwalden"
+  explanation:
+    fr: "Au début du mois d'août, les trois vallées promettent de s'aider contre toute attaque et de régler leurs conflits entre elles. Le document n'a été redécouvert qu'au XVIIIe siècle, et c'est à la fin du XIXe que cette date devient celle de la fondation de la Suisse."
+    de: "Anfang August versprechen sich die drei Talschaften gegenseitige Hilfe gegen Angriffe und regeln Streit untereinander. Die Urkunde wurde erst im 18. Jahrhundert wiederentdeckt; erst Ende des 19. Jahrhunderts wurde ihr Datum zum Gründungsdatum der Schweiz."
+    it: "All'inizio di agosto le tre valli si promettono aiuto reciproco contro ogni attacco e di risolvere le liti tra loro. Il documento fu riscoperto solo nel Settecento, e solo alla fine dell'Ottocento la sua data diventò quella della fondazione della Svizzera."
+    en: "In early August, the three valleys promised to help each other against any attack and to settle their disputes among themselves. The document was only rediscovered in the 18th century, and its date became Switzerland's founding date at the end of the 19th."
+
+- id: federal-constitution
+  year: 1848
+  month: 9
+  day: 12
+  category: politics
+  source: https://fr.wikipedia.org/wiki/Constitution_f%C3%A9d%C3%A9rale_de_la_Suisse_de_1848
+  title:
+    fr: "La première Constitution fédérale entre en vigueur"
+    de: "Die erste Bundesverfassung tritt in Kraft"
+    it: "Entra in vigore la prima Costituzione federale"
+    en: "The first Federal Constitution comes into force"
+  explanation:
+    fr: "Après la courte guerre du Sonderbund, la Suisse passe d'une alliance de cantons à un État fédéral. La Constitution crée le Conseil fédéral, les deux chambres du Parlement et une monnaie commune."
+    de: "Nach dem kurzen Sonderbundskrieg wird die Schweiz von einem Bund der Kantone zu einem Bundesstaat. Die Verfassung schafft den Bundesrat, die beiden Parlamentskammern und eine gemeinsame Währung."
+    it: "Dopo la breve guerra del Sonderbund, la Svizzera passa da un'alleanza di cantoni a uno Stato federale. La Costituzione crea il Consiglio federale, le due camere del Parlamento e una moneta comune."
+    en: "After the short Sonderbund War, Switzerland changed from an alliance of cantons into a federal state. The constitution created the Federal Council, the two chambers of Parliament and a common currency."
+
+- id: women-vote-federal
+  year: 1971
+  month: 2
+  day: 7
+  category: votes
+  source: https://fr.wikipedia.org/wiki/Suffrage_f%C3%A9minin_en_Suisse
+  title:
+    fr: "Les hommes suisses accordent le droit de vote aux femmes"
+    de: "Die Schweizer Männer geben den Frauen das Stimmrecht"
+    it: "Gli uomini svizzeri danno il diritto di voto alle donne"
+    en: "Swiss men give women the right to vote"
+  explanation:
+    fr: "Par deux voix contre une, les hommes acceptent le droit de vote et d'éligibilité des femmes au niveau fédéral, après un premier refus en 1959. Le dernier canton, Appenzell Rhodes-Intérieures, n'y sera contraint par le Tribunal fédéral qu'en 1990."
+    de: "Mit zwei zu eins Stimmen nehmen die Männer das Stimm- und Wahlrecht der Frauen auf Bundesebene an, nach einem ersten Nein 1959. Der letzte Kanton, Appenzell Innerrhoden, wurde erst 1990 vom Bundesgericht dazu gezwungen."
+    it: "Con due voti contro uno, gli uomini accettano il diritto di voto e di eleggibilità delle donne a livello federale, dopo un primo rifiuto nel 1959. L'ultimo cantone, Appenzello Interno, vi fu costretto dal Tribunale federale solo nel 1990."
+    en: "By two votes to one, men approved women's right to vote and stand for election at federal level, after a first refusal in 1959. The last canton, Appenzell Innerrhoden, was only forced to follow by the Federal Supreme Court in 1990."
+
+- id: united-nations
+  year: 2002
+  month: 9
+  day: 10
+  category: politics
+  source: https://fr.wikipedia.org/wiki/Suisse_et_Organisation_des_Nations_unies
+  title:
+    fr: "La Suisse devient membre de l'ONU"
+    de: "Die Schweiz wird Mitglied der UNO"
+    it: "La Svizzera diventa membro dell'ONU"
+    en: "Switzerland becomes a member of the UN"
+  explanation:
+    fr: "Le peuple avait dit oui en mars, de justesse, après un net refus en 1986. Genève accueillait déjà le siège européen des Nations unies depuis des décennies."
+    de: "Das Volk hatte im März knapp Ja gesagt, nach einem klaren Nein 1986. Genf beherbergte schon seit Jahrzehnten den europäischen Sitz der Vereinten Nationen."
+    it: "Il popolo aveva detto sì a marzo, di misura, dopo un netto rifiuto nel 1986. Ginevra ospitava già da decenni la sede europea delle Nazioni Unite."
+    en: "Voters had narrowly said yes in March, after a clear no in 1986. Geneva had already been home to the UN's European headquarters for decades."
