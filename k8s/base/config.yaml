@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: database
+data:
+  DB_URL: jdbc:postgresql://postgres:5432/chronology
+  DB_USERNAME: chronology

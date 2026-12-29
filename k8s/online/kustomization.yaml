@@ -1,0 +1,22 @@
+# The shared portfolio server (MartinSalm/portfolio-infra), which creates the namespace and the database.
+# Deployed by Argo CD from this folder on main. CI writes the new image tag (the commit SHA) after each build.
+namespace: chronology
+resources:
+  - ../base
+  - route.yaml
+images:
+  - name: chronology-backend
+    newName: ghcr.io/martinsalm/chronology-backend
+    newTag: latest
+  - name: chronology-frontend
+    newName: ghcr.io/martinsalm/chronology-frontend
+    newTag: latest
+patches:
+  # The shared PostgreSQL lives in the namespace databases: the short name postgres would look in chronology.
+  - target:
+      kind: ConfigMap
+      name: database
+    patch: |-
+      - op: replace
+        path: /data/DB_URL
+        value: jdbc:postgresql://postgres.databases:5432/chronology

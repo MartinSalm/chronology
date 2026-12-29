@@ -1,0 +1,34 @@
+# 01:30, half an hour after Swiss Time Guess's job: two JVMs starting together could run the shared server out of memory.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: schedule-rounds
+spec:
+  schedule: "30 1 * * *"
+  timeZone: Europe/Zurich
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      backoffLimit: 3
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: schedule-rounds
+              image: chronology-backend
+              envFrom:
+                - configMapRef:
+                    name: database
+              env:
+                - name: SPRING_PROFILES_ACTIVE
+                  value: schedule-rounds
+                - name: DB_PASSWORD
+                  valueFrom:
+                    secretKeyRef:
+                      name: database
+                      key: password
+              resources:
+                requests:
+                  memory: 256Mi
+                limits:
+                  memory: 768Mi
