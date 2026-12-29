@@ -3,6 +3,7 @@ package ch.helvetigames.chronology.game;
 import ch.helvetigames.chronology.exception.GameNotFoundException;
 import ch.helvetigames.chronology.exception.GameRuleException;
 import ch.helvetigames.chronology.exception.InvalidTryException;
+import ch.helvetigames.chronology.exception.NicknameTakenException;
 import ch.helvetigames.chronology.exception.RoundNotFoundException;
 import ch.helvetigames.chronology.round.RoundRepository;
 import org.springframework.stereotype.Service;
@@ -51,6 +52,23 @@ public class GameService {
 		requireAllCardsOnce(game, order);
 		requireLockedCardsInPlace(game, order);
 		gameRepository.addTry(gameId, game.tries().size() + 1, order, clock.instant());
+		return find(gameId);
+	}
+
+	@Transactional
+	public Game publishScore(UUID gameId, String nickname) {
+		Game game = findForUpdate(gameId);
+		if (!game.isSolved()) {
+			throw new GameRuleException("Only a solved round enters the leaderboard");
+		}
+		if (game.nickname() != null) {
+			throw new GameRuleException("The score is already published");
+		}
+		String strippedNickname = nickname.strip();
+		if (gameRepository.isNicknameTaken(game.roundDate(), strippedNickname)) {
+			throw new NicknameTakenException(strippedNickname);
+		}
+		gameRepository.saveNickname(gameId, strippedNickname);
 		return find(gameId);
 	}
 

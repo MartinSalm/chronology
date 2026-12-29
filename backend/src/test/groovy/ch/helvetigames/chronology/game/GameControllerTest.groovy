@@ -17,6 +17,7 @@ import java.time.ZoneId
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put
 
 class GameControllerTest extends IntegrationSpecification {
 
@@ -172,6 +173,89 @@ class GameControllerTest extends IntegrationSpecification {
 
         then:
         jdbcTemplate.queryForList("SELECT number FROM game_try WHERE game_id = ? ORDER BY number", Integer, UUID.fromString(game.id)) == [1, 2]
+    }
+
+    def "a solved game enters today's leaderboard under its stripped nickname"() {
+        given:
+        Map game = startGame()
+        submitTry(game.id, SOLUTION)
+
+        when:
+        Map publishedGame = json(publishScore(game.id, " Heidi "))
+        List leaderboard = new JsonSlurper().parseText(
+                perform(get("/api/challenges/${TODAY}/leaderboard")).getContentAsString(StandardCharsets.UTF_8)) as List
+
+        then:
+        publishedGame.nickname == "Heidi"
+        leaderboard.size() == 1
+        leaderboard[0].nickname == "Heidi"
+        leaderboard[0].tries == 1
+        leaderboard[0].durationSeconds >= 0
+    }
+
+    def "today's date comes from the server"() {
+        expect:
+        json(perform(get("/api/challenges/today"))).date == TODAY.toString()
+    }
+
+    def "an unsolved game can't enter the leaderboard"() {
+        expect:
+        publishScore(startGame().id, "Heidi").status == 409
+    }
+
+    def "a game enters the leaderboard only once"() {
+        given:
+        Map game = startGame()
+        submitTry(game.id, SOLUTION)
+        publishScore(game.id, "Heidi")
+
+        expect:
+        publishScore(game.id, "Peter").status == 409
+    }
+
+    def "a nickname enters the leaderboard once a day, whatever its case"() {
+        given:
+        Map firstGame = startGame()
+        submitTry(firstGame.id, SOLUTION)
+        publishScore(firstGame.id, "Heidi")
+        Map secondGame = startGame()
+        submitTry(secondGame.id, SOLUTION)
+
+        expect:
+        publishScore(secondGame.id, " heidi ").status == 409
+        json(publishScore(secondGame.id, "Peter")).nickname == "Peter"
+    }
+
+    def "the same nickname is free again the next day"() {
+        given:
+        def yesterday = TODAY.minusDays(1)
+        scheduleRound(yesterday)
+        def yesterdayGameId = UUID.randomUUID()
+        jdbcTemplate.update("INSERT INTO game (id, round_date, started_at, nickname) VALUES (?, ?, ?, ?)",
+                yesterdayGameId, yesterday, Timestamp.from(Instant.now().minusSeconds(86400)), "Heidi")
+        Map game = startGame()
+        submitTry(game.id, SOLUTION)
+
+        expect:
+        json(publishScore(game.id, "Heidi")).nickname == "Heidi"
+    }
+
+    def "rejects the nickname '#nickname'"() {
+        given:
+        Map game = startGame()
+        submitTry(game.id, SOLUTION)
+
+        expect:
+        publishScore(game.id, nickname).status == 400
+
+        where:
+        nickname << [null, "  ", "a" * 21]
+    }
+
+    private MockHttpServletResponse publishScore(Object gameId, String nickname) {
+        perform(put("/api/games/${gameId}/score")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(JsonOutput.toJson([nickname: nickname])))
     }
 
     private void doesNotGiveTheOrderAway(Map game) {

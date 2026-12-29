@@ -51,6 +51,16 @@ public class GameRepository {
 		});
 	}
 
+	public boolean isNicknameTaken(LocalDate roundDate, String nickname) {
+		return Boolean.TRUE.equals(jdbcTemplate.queryForObject(
+				"SELECT EXISTS (SELECT 1 FROM game WHERE round_date = ? AND LOWER(nickname) = LOWER(?))",
+				Boolean.class, roundDate, nickname));
+	}
+
+	public void saveNickname(UUID gameId, String nickname) {
+		jdbcTemplate.update("UPDATE game SET nickname = ? WHERE id = ?", nickname, gameId);
+	}
+
 	private Optional<Game> find(String gameQuery, UUID gameId) {
 		return jdbcTemplate.query(gameQuery, (row, rowNumber) -> {
 					LocalDate roundDate = row.getObject("round_date", LocalDate.class);
