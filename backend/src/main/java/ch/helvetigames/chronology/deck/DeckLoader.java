@@ -1,8 +1,8 @@
 package ch.helvetigames.chronology.deck;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.core.io.ClassPathResource;
 import org.springframework.core.io.Resource;
 import tools.jackson.core.type.TypeReference;
 import tools.jackson.dataformat.yaml.YAMLMapper;
@@ -26,8 +26,8 @@ public class DeckLoader {
 	private static final Pattern FOUR_DIGITS = Pattern.compile("\\d{4}");
 
 	@Bean
-	Deck deck() {
-		return load(new ClassPathResource("deck.yaml"));
+	Deck deck(@Value("${deck.location}") Resource deckFile) {
+		return load(deckFile);
 	}
 
 	public static Deck load(Resource yaml) {

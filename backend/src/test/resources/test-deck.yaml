@@ -19,3 +19,87 @@
   source: https://example.org/modern-a
   title: { fr: "Moderne A", de: "Modern A", it: "Moderno A", en: "Modern A" }
   explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: old-c
+  year: 1291
+  category: history
+  source: https://example.org/old-c
+  title: { fr: "Titre old-c", de: "Titel old-c", it: "Titolo old-c", en: "Title old-c" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: old-d
+  year: 1648
+  category: history
+  source: https://example.org/old-d
+  title: { fr: "Titre old-d", de: "Titel old-d", it: "Titolo old-d", en: "Title old-d" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: old-e
+  year: 1798
+  category: history
+  source: https://example.org/old-e
+  title: { fr: "Titre old-e", de: "Titel old-e", it: "Titolo old-e", en: "Title old-e" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: modern-b
+  year: 1848
+  category: history
+  source: https://example.org/modern-b
+  title: { fr: "Titre modern-b", de: "Titel modern-b", it: "Titolo modern-b", en: "Title modern-b" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: modern-c
+  year: 1914
+  category: history
+  source: https://example.org/modern-c
+  title: { fr: "Titre modern-c", de: "Titel modern-c", it: "Titolo modern-c", en: "Title modern-c" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: modern-d
+  year: 1939
+  category: history
+  source: https://example.org/modern-d
+  title: { fr: "Titre modern-d", de: "Titel modern-d", it: "Titolo modern-d", en: "Title modern-d" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: postwar-a
+  year: 1959
+  category: history
+  source: https://example.org/postwar-a
+  title: { fr: "Titre postwar-a", de: "Titel postwar-a", it: "Titolo postwar-a", en: "Title postwar-a" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: postwar-b
+  year: 1964
+  category: history
+  source: https://example.org/postwar-b
+  title: { fr: "Titre postwar-b", de: "Titel postwar-b", it: "Titolo postwar-b", en: "Title postwar-b" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: postwar-c
+  year: 1971
+  category: history
+  source: https://example.org/postwar-c
+  title: { fr: "Titre postwar-c", de: "Titel postwar-c", it: "Titolo postwar-c", en: "Title postwar-c" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: postwar-d
+  year: 1971
+  category: history
+  source: https://example.org/postwar-d
+  title: { fr: "Titre postwar-d", de: "Titel postwar-d", it: "Titolo postwar-d", en: "Title postwar-d" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: recent-a
+  year: 1992
+  category: history
+  source: https://example.org/recent-a
+  title: { fr: "Titre recent-a", de: "Titel recent-a", it: "Titolo recent-a", en: "Title recent-a" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: recent-b
+  year: 2002
+  category: history
+  source: https://example.org/recent-b
+  title: { fr: "Titre recent-b", de: "Titel recent-b", it: "Titolo recent-b", en: "Title recent-b" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: recent-c
+  year: 2016
+  category: history
+  source: https://example.org/recent-c
+  title: { fr: "Titre recent-c", de: "Titel recent-c", it: "Titolo recent-c", en: "Title recent-c" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }
+- id: recent-d
+  year: 2016
+  category: history
+  source: https://example.org/recent-d
+  title: { fr: "Titre recent-d", de: "Titel recent-d", it: "Titolo recent-d", en: "Title recent-d" }
+  explanation: { fr: "Texte.", de: "Text.", it: "Testo.", en: "Text." }

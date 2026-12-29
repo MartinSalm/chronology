@@ -9,7 +9,7 @@ import org.springframework.transaction.annotation.Transactional
 import spock.lang.Specification
 
 @Import(TestcontainersConfiguration)
-@SpringBootTest
+@SpringBootTest(properties = "deck.location=classpath:test-deck.yaml")
 @AutoConfigureMockMvc
 @Transactional
 abstract class IntegrationSpecification extends Specification {
