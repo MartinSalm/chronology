@@ -6,6 +6,7 @@ import ch.helvetigames.chronology.deck.Era;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
+import java.security.SecureRandom;
 import java.time.Clock;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -15,7 +16,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
-import java.util.Random;
 import java.util.Set;
 import java.util.stream.IntStream;
 
@@ -23,6 +23,8 @@ import java.util.stream.IntStream;
 public class RoundScheduler {
 
 	private static final int MAIN_ERA_CARDS = 3;
+	// Not seeded: a seed anyone can compute would give the order away. The stored order is what everyone sees.
+	private static final SecureRandom RANDOM = new SecureRandom();
 
 	private final RoundRepository roundRepository;
 	private final Deck deck;
@@ -54,7 +56,7 @@ public class RoundScheduler {
 		pickFromEra(eras.getFirst(), MAIN_ERA_CARDS, date, lastUsed, picked, takenYears);
 		pickFromEra(eras.get(1), 1, date, lastUsed, picked, takenYears);
 		pickFromEra(eras.get(2), 1, date, lastUsed, picked, takenYears);
-		return shuffle(date, picked);
+		return shuffle(picked);
 	}
 
 	// Main era first: it rotates with the day; the two others are the remaining eras minus one, also rotating.
@@ -88,12 +90,11 @@ public class RoundScheduler {
 		}
 	}
 
-	private static List<RoundCard> shuffle(LocalDate date, List<DeckEvent> events) {
+	private static List<RoundCard> shuffle(List<DeckEvent> events) {
 		List<DeckEvent> correctOrder = events.stream().sorted(Comparator.comparing(DeckEvent::sortDate)).toList();
 		List<DeckEvent> shownOrder = new ArrayList<>(correctOrder);
-		Random random = new Random(date.toEpochDay());
 		while (shownOrder.equals(correctOrder)) {
-			Collections.shuffle(shownOrder, random);
+			Collections.shuffle(shownOrder, RANDOM);
 		}
 		return IntStream.range(0, shownOrder.size())
 				.mapToObj(position -> new RoundCard(

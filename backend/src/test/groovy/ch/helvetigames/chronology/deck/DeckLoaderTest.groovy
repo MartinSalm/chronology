@@ -52,6 +52,18 @@ class DeckLoaderTest extends Specification {
         !deck.inEra(Era.BEFORE_1800)*.id().contains("modern-a")
     }
 
+    def "a retired event is never picked again, but rounds that used it still find it"() {
+        given:
+        def yaml = event("kept", 1500) + event("old", 1600).replace("  year: 1600\n", "  year: 1600\n  retired: true\n")
+
+        when:
+        def deck = DeckLoader.load(new ByteArrayResource(yaml.getBytes("UTF-8")))
+
+        then:
+        deck.inEra(Era.BEFORE_1800)*.id() == ["kept"]
+        deck.byId("old").year() == 1600
+    }
+
     def "an unknown id is refused"() {
         when:
         DeckLoader.load(new ClassPathResource("test-deck.yaml")).byId("nothing")

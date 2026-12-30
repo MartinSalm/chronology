@@ -15,7 +15,7 @@ public class Deck {
 	}
 
 	public List<DeckEvent> inEra(Era era) {
-		return events.stream().filter(event -> event.era() == era).toList();
+		return events.stream().filter(event -> event.era() == era && !event.isRetired()).toList();
 	}
 
 	public DeckEvent byId(String id) {

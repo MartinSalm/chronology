@@ -69,19 +69,25 @@ class RoundSchedulerTest extends IntegrationSpecification {
         !ids.contains("old-b")
     }
 
-    def "the first order is shuffled, never already correct, and the same for every run"() {
+    def "the first order is shuffled and never already correct"() {
         expect:
         (0..20).each { offset ->
             def date = TODAY.plusDays(offset)
             def first = scheduler().pick(date, [:])
-            def second = scheduler().pick(date, [:])
-            assert first == second
             assert first*.shownPosition() == [0, 1, 2, 3, 4]
             assert first*.correctPosition() != [0, 1, 2, 3, 4]
             assert first*.correctPosition().sort() == [0, 1, 2, 3, 4]
             def eventsInCorrectOrder = first.sort(false) { it.correctPosition() }*.event()
             assert eventsInCorrectOrder*.sortDate() == eventsInCorrectOrder*.sortDate().sort(false)
         }
+    }
+
+    def "the first order can't be worked out from the date"() {
+        when:
+        def shuffles = (1..20).collect { scheduler().pick(TODAY, [:])*.correctPosition() } as Set
+
+        then:
+        shuffles.size() > 1
     }
 
     def "schedules today and the coming days, and a second run changes nothing"() {

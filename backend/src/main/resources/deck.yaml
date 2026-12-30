@@ -1,6 +1,7 @@
 # The events of the game. Every date comes from the page named in source.
 # Titles never contain the year: the player has to find it.
 # Day and month are only given when the source states them.
+# Never delete or rename an event: past and upcoming rounds refer to its id. Add `retired: true` instead.
 
 - id: federal-charter
   year: 1291
@@ -514,10 +515,10 @@
   category: sport
   source: https://en.wikipedia.org/wiki/1928_Winter_Olympics
   title:
-    fr: "Premiers Jeux olympiques d'hiver à Saint-Moritz"
-    de: "Erste Olympische Winterspiele in St. Moritz"
-    it: "Primi Giochi olimpici invernali a St. Moritz"
-    en: "First Winter Olympics in St. Moritz"
+    fr: "Les Jeux olympiques d'hiver à Saint-Moritz"
+    de: "Die Olympischen Winterspiele in St. Moritz"
+    it: "I Giochi olimpici invernali a St. Moritz"
+    en: "The Winter Olympics come to St. Moritz"
   explanation:
     fr: "La station grisonne accueille les deuxièmes Jeux d'hiver de l'histoire, les premiers en Suisse. Saint-Moritz les organisera une seconde fois vingt ans plus tard."
     de: "Der Bündner Ferienort empfängt die zweiten Winterspiele der Geschichte, die ersten in der Schweiz. Zwanzig Jahre später richtet St. Moritz sie ein zweites Mal aus."

@@ -2,7 +2,7 @@
 
 A daily game: put five Swiss events in date order.
 
-> **Status:** in development. It will run at https://helvetigames.ch/chronology/, next to [Swiss Time Guess](https://github.com/MartinSalm/swiss-time-guess).
+> **Status:** first version, at https://helvetigames.ch/chronology/, next to [Swiss Time Guess](https://github.com/MartinSalm/swiss-time-guess).
 
 ## The game
 
@@ -50,6 +50,25 @@ docker ps --format '{{.Names}} {{.Ports}}' | grep kindccm
 ```
 
 Both games run side by side: each pod looks up short names like `backend` in its own namespace first. The `schedule-rounds` CronJob runs every night at 01:30, Swiss time.
+
+## Online
+
+The game runs in the namespace `chronology` of the shared k3s server made in [portfolio-infra](https://github.com/MartinSalm/portfolio-infra), at https://helvetigames.ch/chronology/. The route removes `/chronology` before the request reaches the pods. Its database lives in the shared PostgreSQL of the server, in the namespace `databases`.
+
+Every merge to `main` builds the images for ARM, publishes them on GHCR, and commits their tag in [k8s/online](k8s/online). Argo CD, in the cluster, watches that folder and applies what changed. CI has no access to the cluster.
+
+Once, from portfolio-infra, before the first deploy: the namespace, the Argo CD Application and the database, whose password goes into the Secret `database`.
+
+```bash
+kubectl --context portfolio apply -f cluster/sites/chronology.yaml
+./scripts/add-database.sh chronology chronology
+```
+
+Then, after the first deploy, the first rounds (afterwards the CronJob schedules them every night at 01:30):
+
+```bash
+kubectl --context portfolio -n chronology create job first-run --from=cronjob/schedule-rounds
+```
 
 ## The deck
 

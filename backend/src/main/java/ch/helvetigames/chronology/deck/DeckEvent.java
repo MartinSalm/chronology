@@ -11,7 +11,12 @@ public record DeckEvent(
 		String category,
 		String source,
 		Map<String, String> title,
-		Map<String, String> explanation) {
+		Map<String, String> explanation,
+		Boolean retired) {
+
+	public boolean isRetired() {
+		return Boolean.TRUE.equals(retired);
+	}
 
 	public Era era() {
 		return Era.of(year);
