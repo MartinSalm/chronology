@@ -8,9 +8,10 @@ BEGIN;
 TRUNCATE game_try, game;
 DELETE FROM round_card WHERE round_date > (now() AT TIME ZONE 'Europe/Zurich')::date;
 DELETE FROM round WHERE round_date > (now() AT TIME ZONE 'Europe/Zurich')::date;
--- Today's round moves far into the past: its events count as used, so today gets other ones.
-INSERT INTO round SELECT round_date - 10000 FROM round WHERE round_date = (now() AT TIME ZONE 'Europe/Zurich')::date;
-UPDATE round_card SET round_date = round_date - 10000 WHERE round_date = (now() AT TIME ZONE 'Europe/Zurich')::date;
+-- Today's round moves to the day before the oldest one: its events count as used, so today gets other ones.
+CREATE TEMPORARY TABLE moved_round ON COMMIT DROP AS SELECT MIN(round_date) - 1 AS round_date FROM round;
+INSERT INTO round SELECT round_date FROM moved_round;
+UPDATE round_card SET round_date = (SELECT round_date FROM moved_round) WHERE round_date = (now() AT TIME ZONE 'Europe/Zurich')::date;
 DELETE FROM round WHERE round_date = (now() AT TIME ZONE 'Europe/Zurich')::date;
 COMMIT;
 SQL
