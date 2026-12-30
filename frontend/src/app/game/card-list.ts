@@ -1,5 +1,5 @@
 import { CdkDrag, CdkDragDrop, CdkDropList, moveItemInArray } from '@angular/cdk/drag-drop';
-import { Component, inject, input, linkedSignal, output } from '@angular/core';
+import { ChangeDetectorRef, Component, inject, input, linkedSignal, output } from '@angular/core';
 import { TranslatePipe } from '../i18n/translate.pipe';
 import { TranslationService } from '../i18n/translation.service';
 import { Card } from './game-api';
@@ -132,6 +132,7 @@ export class CardList {
   readonly tried = output<number[]>();
 
   protected readonly translation = inject(TranslationService);
+  private readonly changeDetector = inject(ChangeDetectorRef);
   // One colour per card, kept wherever it moves; green is left for the locked ones.
   protected readonly cardColors = ['#3b6fd8', '#e07b39', '#8e55c9', '#d6457a', '#c9a227'];
   protected readonly arrangement = linkedSignal(() => [...this.cards()]);
@@ -144,6 +145,8 @@ export class CardList {
     const to = this.unlockedIndexAt(event.currentIndex);
     moveItemInArray(moved, from, to);
     this.arrangement.set(this.arrangement().map((card) => (card.locked ? card : moved.shift()!)));
+    // The drag library has just removed its offsets: redraw now, or the old order shows for a frame.
+    this.changeDetector.detectChanges();
   }
 
   protected canMove(position: number, direction: -1 | 1): boolean {
