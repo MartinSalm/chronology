@@ -84,6 +84,7 @@ import { Card } from './game-api';
 
     li.locked {
       border-color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 16%, var(--surface));
       cursor: default;
     }
 
