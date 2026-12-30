@@ -16,7 +16,12 @@ import { Card } from './game-api';
       (cdkDropListDropped)="drop($event)"
     >
       @for (card of arrangement(); track card.card; let position = $index) {
-        <li cdkDrag [cdkDragDisabled]="card.locked || disabled()" [class.locked]="card.locked">
+        <li
+          cdkDrag
+          [cdkDragDisabled]="card.locked || disabled()"
+          [class.locked]="card.locked"
+          [style.--card-color]="cardColors[card.card]"
+        >
           <span class="title">{{ card.title[translation.language()] }}</span>
           @if (card.locked) {
             <span class="mark" [attr.aria-label]="'game.locked' | translate">✓</span>
@@ -76,6 +81,7 @@ import { Card } from './game-api';
       min-height: 60px;
       padding: 8px 8px 8px 16px;
       border: 1px solid var(--border);
+      border-left: 6px solid var(--card-color);
       border-radius: 8px;
       background: var(--surface);
       cursor: grab;
@@ -126,6 +132,8 @@ export class CardList {
   readonly tried = output<number[]>();
 
   protected readonly translation = inject(TranslationService);
+  // One colour per card, kept wherever it moves; green is left for the locked ones.
+  protected readonly cardColors = ['#3b6fd8', '#e07b39', '#8e55c9', '#d6457a', '#c9a227'];
   protected readonly arrangement = linkedSignal(() => [...this.cards()]);
 
   protected readonly canDropAt = (index: number): boolean => !this.arrangement()[index].locked;
