@@ -1,0 +1,1106 @@
+# The events of the game. Every date comes from the page named in source.
+# Titles never contain the year: the player has to find it.
+# Day and month are only given when the source states them.
+# Never delete or rename an event: past and upcoming rounds refer to its id. Add `retired: true` instead.
+
+- id: federal-charter
+  year: 1291
+  month: 8
+  category: history
+  source: https://en.wikipedia.org/wiki/Federal_Charter_of_1291
+  title:
+    fr: "Le Pacte fédéral d'Uri, Schwytz et Unterwald"
+    de: "Der Bundesbrief von Uri, Schwyz und Unterwalden"
+    it: "Il Patto federale di Uri, Svitto e Untervaldo"
+    en: "The Federal Charter of Uri, Schwyz and Unterwalden"
+  explanation:
+    fr: "Au début du mois d'août, les trois vallées promettent de s'aider contre toute attaque et de régler leurs conflits entre elles. Bien plus tard, sa date a été choisie pour la fête nationale, le 1er août."
+    de: "Anfang August versprechen sich die drei Talschaften gegenseitige Hilfe gegen Angriffe und regeln Streit untereinander. Viel später wurde ihr Datum für den Nationalfeiertag gewählt, den 1. August."
+    it: "All'inizio di agosto le tre valli si promettono aiuto reciproco contro ogni attacco e di risolvere le liti tra loro. Molto più tardi, la sua data è stata scelta per la festa nazionale, il 1° agosto."
+    en: "In early August, the three valleys promised to help each other against any attack and to settle their disputes among themselves. Much later, its date was chosen for Swiss National Day, 1 August."
+
+- id: morgarten
+  year: 1315
+  month: 11
+  day: 15
+  category: history
+  source: https://en.wikipedia.org/wiki/Battle_of_Morgarten
+  title:
+    fr: "La bataille de Morgarten"
+    de: "Die Schlacht am Morgarten"
+    it: "La battaglia di Morgarten"
+    en: "The Battle of Morgarten"
+  explanation:
+    fr: "Les hommes de Schwytz, aidés d'Uri et d'Unterwald, tendent une embuscade à une armée autrichienne au bord du lac d'Ägeri. Cette victoire renforce l'alliance des trois vallées, qui renouvellent leur pacte peu après."
+    de: "Die Schwyzer, unterstützt von Uri und Unterwalden, legen einem österreichischen Heer am Ägerisee einen Hinterhalt. Der Sieg stärkt das Bündnis der drei Talschaften, die ihren Bund kurz darauf erneuern."
+    it: "Gli uomini di Svitto, aiutati da Uri e Untervaldo, tendono un'imboscata a un esercito austriaco sulle rive del lago di Ägeri. La vittoria rafforza l'alleanza delle tre valli, che rinnovano il loro patto poco dopo."
+    en: "Men from Schwyz, helped by Uri and Unterwalden, ambushed an Austrian army by Lake Ägeri. The victory strengthened the alliance of the three valleys, which renewed their pact soon after."
+
+- id: sempach
+  year: 1386
+  month: 7
+  day: 9
+  category: history
+  source: https://en.wikipedia.org/wiki/Battle_of_Sempach
+  title:
+    fr: "La bataille de Sempach"
+    de: "Die Schlacht bei Sempach"
+    it: "La battaglia di Sempach"
+    en: "The Battle of Sempach"
+  explanation:
+    fr: "Les Confédérés battent l'armée du duc Léopold III d'Autriche, qui meurt au combat. La légende y ajoute plus tard le héros Arnold de Winkelried, dont l'existence n'est pas prouvée."
+    de: "Die Eidgenossen schlagen das Heer von Herzog Leopold III. von Österreich, der in der Schlacht fällt. Die Legende fügt später den Helden Arnold Winkelried hinzu, dessen Existenz nicht belegt ist."
+    it: "I Confederati sconfiggono l'esercito del duca Leopoldo III d'Austria, che muore in battaglia. La leggenda vi aggiunge più tardi l'eroe Arnold Winkelried, la cui esistenza non è provata."
+    en: "The Confederates defeated the army of Duke Leopold III of Austria, who died in the fighting. Legend later added the hero Arnold Winkelried, whose existence has never been proven."
+
+- id: st-jakob
+  year: 1444
+  month: 8
+  day: 26
+  category: history
+  source: https://en.wikipedia.org/wiki/Battle_of_St._Jakob_an_der_Birs
+  title:
+    fr: "La bataille de Saint-Jacques sur la Birse, près de Bâle"
+    de: "Die Schlacht bei St. Jakob an der Birs, vor Basel"
+    it: "La battaglia di San Giacomo sulla Birsa, presso Basilea"
+    en: "The Battle of St. Jakob an der Birs, near Basel"
+  explanation:
+    fr: "Quelques centaines de Confédérés affrontent une armée française bien plus nombreuse et sont presque tous tués. Leur résistance impressionne pourtant tant le futur roi Louis XI qu'il fait la paix avec eux."
+    de: "Einige hundert Eidgenossen stellen sich einem viel grösseren französischen Heer und fallen fast alle. Ihr Widerstand beeindruckt den späteren König Ludwig XI. aber so sehr, dass er mit ihnen Frieden schliesst."
+    it: "Qualche centinaio di Confederati affronta un esercito francese molto più numeroso e viene quasi interamente ucciso. La loro resistenza impressiona però il futuro re Luigi XI, che fa la pace con loro."
+    en: "A few hundred Confederates faced a much larger French army and were almost all killed. Their resistance impressed the future King Louis XI so much that he made peace with them."
+
+- id: basel-university
+  year: 1460
+  month: 4
+  day: 4
+  category: science
+  source: https://en.wikipedia.org/wiki/University_of_Basel
+  title:
+    fr: "Fondation de l'Université de Bâle"
+    de: "Gründung der Universität Basel"
+    it: "Fondazione dell'Università di Basilea"
+    en: "The University of Basel is founded"
+  explanation:
+    fr: "C'est la plus ancienne université de Suisse, créée avec l'accord du pape Pie II. Érasme, Paracelse et plus tard Nietzsche y ont enseigné ou travaillé."
+    de: "Es ist die älteste Universität der Schweiz, gegründet mit der Zustimmung von Papst Pius II. Erasmus, Paracelsus und später Nietzsche lehrten oder wirkten hier."
+    it: "È la più antica università della Svizzera, creata con l'approvazione di papa Pio II. Erasmo, Paracelso e più tardi Nietzsche vi hanno insegnato o lavorato."
+    en: "It is Switzerland's oldest university, created with the approval of Pope Pius II. Erasmus, Paracelsus and later Nietzsche taught or worked there."
+
+- id: murten
+  year: 1476
+  month: 6
+  day: 22
+  category: history
+  source: https://en.wikipedia.org/wiki/Battle_of_Morat
+  title:
+    fr: "La bataille de Morat contre Charles le Téméraire"
+    de: "Die Schlacht bei Murten gegen Karl den Kühnen"
+    it: "La battaglia di Morat contro Carlo il Temerario"
+    en: "The Battle of Murten against Charles the Bold"
+  explanation:
+    fr: "Les Confédérés écrasent l'armée du duc de Bourgogne, qui assiégeait la petite ville. Avec Grandson et Nancy, cette défaite met fin aux ambitions de Charles le Téméraire."
+    de: "Die Eidgenossen vernichten das Heer des Herzogs von Burgund, das die kleine Stadt belagerte. Zusammen mit Grandson und Nancy beendet diese Niederlage die Pläne Karls des Kühnen."
+    it: "I Confederati travolgono l'esercito del duca di Borgogna, che assediava la cittadina. Con Grandson e Nancy, questa sconfitta mette fine alle ambizioni di Carlo il Temerario."
+    en: "The Confederates crushed the army of the Duke of Burgundy, which was besieging the small town. Together with Grandson and Nancy, the defeat ended the ambitions of Charles the Bold."
+
+- id: stans
+  year: 1481
+  category: politics
+  source: https://en.wikipedia.org/wiki/Stanser_Verkommnis
+  title:
+    fr: "Le Convenant de Stans sauve la Confédération"
+    de: "Das Stanser Verkommnis rettet die Eidgenossenschaft"
+    it: "Il Patto di Stans salva la Confederazione"
+    en: "The Stanser Verkommnis keeps the Confederation together"
+  explanation:
+    fr: "Après les guerres de Bourgogne, cantons des villes et cantons de la campagne se disputent le butin et le pouvoir. L'accord de Stans règle le conflit et ouvre la porte à Fribourg et Soleure."
+    de: "Nach den Burgunderkriegen streiten Stadt- und Landorte um Beute und Macht. Das Abkommen von Stans legt den Streit bei und öffnet Freiburg und Solothurn den Weg in den Bund."
+    it: "Dopo le guerre di Borgogna, i cantoni cittadini e quelli rurali litigano per il bottino e il potere. L'accordo di Stans risolve il conflitto e apre la porta a Friburgo e Soletta."
+    en: "After the Burgundian Wars, the city cantons and the rural cantons quarrelled over loot and power. The agreement made at Stans settled the conflict and opened the way for Fribourg and Solothurn to join."
+
+- id: swiss-guard
+  year: 1506
+  category: history
+  source: https://en.wikipedia.org/wiki/Pontifical_Swiss_Guard
+  title:
+    fr: "Le pape engage la Garde suisse"
+    de: "Der Papst stellt die Schweizergarde auf"
+    it: "Il papa istituisce la Guardia svizzera"
+    en: "The Pope creates the Swiss Guard"
+  explanation:
+    fr: "Le pape Jules II fait venir des mercenaires suisses, alors réputés les meilleurs soldats d'Europe, pour le protéger. La Garde existe toujours au Vatican et recrute uniquement des citoyens suisses catholiques."
+    de: "Papst Julius II. holt Schweizer Söldner, damals die gefragtesten Soldaten Europas, zu seinem Schutz nach Rom. Die Garde gibt es im Vatikan bis heute; sie nimmt nur katholische Schweizer Bürger auf."
+    it: "Papa Giulio II chiama mercenari svizzeri, allora considerati i migliori soldati d'Europa, per proteggerlo. La Guardia esiste ancora in Vaticano e recluta solo cittadini svizzeri cattolici."
+    en: "Pope Julius II brought in Swiss mercenaries, then seen as the best soldiers in Europe, to protect him. The Guard still serves at the Vatican and only recruits Catholic Swiss citizens."
+
+- id: marignano
+  year: 1515
+  month: 9
+  category: history
+  source: https://en.wikipedia.org/wiki/Battle_of_Marignano
+  title:
+    fr: "La défaite de Marignan face à la France"
+    de: "Die Niederlage von Marignano gegen Frankreich"
+    it: "La sconfitta di Marignano contro la Francia"
+    en: "The defeat at Marignano against France"
+  explanation:
+    fr: "Près de Milan, les Confédérés sont battus en deux jours par l'armée du roi François Ier. Cette défaite met fin à leurs conquêtes en Italie ; on y voit souvent le début de la neutralité suisse."
+    de: "Bei Mailand werden die Eidgenossen in zwei Tagen vom Heer König Franz' I. geschlagen. Die Niederlage beendet ihre Eroberungen in Italien; oft gilt sie als Anfang der Schweizer Neutralität."
+    it: "Vicino a Milano, i Confederati vengono sconfitti in due giorni dall'esercito del re Francesco I. La sconfitta mette fine alle loro conquiste in Italia; spesso vi si vede l'inizio della neutralità svizzera."
+    en: "Near Milan, the Confederates were beaten over two days by the army of King Francis I. The defeat ended their conquests in Italy, and is often seen as the start of Swiss neutrality."
+
+- id: zwingli
+  year: 1519
+  month: 1
+  day: 1
+  category: religion
+  source: https://en.wikipedia.org/wiki/Huldrych_Zwingli
+  title:
+    fr: "Zwingli prêche pour la première fois à Zurich"
+    de: "Zwingli predigt zum ersten Mal in Zürich"
+    it: "Zwingli predica per la prima volta a Zurigo"
+    en: "Zwingli gives his first sermon in Zurich"
+  explanation:
+    fr: "Nouveau prêtre du Grossmünster, Huldrych Zwingli commence à expliquer la Bible directement au peuple. Ses idées mènent Zurich à la Réforme protestante, puis une partie de la Suisse."
+    de: "Als neuer Leutpriester am Grossmünster beginnt Huldrych Zwingli, die Bibel direkt dem Volk auszulegen. Seine Ideen führen Zürich und danach einen Teil der Schweiz zur Reformation."
+    it: "Nuovo predicatore del Grossmünster, Huldrych Zwingli comincia a spiegare la Bibbia direttamente al popolo. Le sue idee portano Zurigo, e poi parte della Svizzera, alla Riforma protestante."
+    en: "As the new preacher at the Grossmünster, Huldrych Zwingli began explaining the Bible directly to the people. His ideas led Zurich, and then part of Switzerland, into the Protestant Reformation."
+
+- id: geneva-reformation
+  year: 1536
+  month: 5
+  day: 21
+  category: religion
+  source: https://en.wikipedia.org/wiki/Genevan_Reformation
+  title:
+    fr: "Genève adopte la Réforme"
+    de: "Genf nimmt die Reformation an"
+    it: "Ginevra adotta la Riforma"
+    en: "Geneva adopts the Reformation"
+  explanation:
+    fr: "Réunis en assemblée, les habitants jurent de vivre selon l'Évangile et proclament leur ville république. Jean Calvin arrive peu après et fait de Genève la « Rome protestante »."
+    de: "In einer Versammlung schwören die Einwohner, nach dem Evangelium zu leben, und erklären ihre Stadt zur Republik. Kurz darauf kommt Johannes Calvin und macht Genf zum «protestantischen Rom»."
+    it: "Riuniti in assemblea, gli abitanti giurano di vivere secondo il Vangelo e proclamano la città repubblica. Poco dopo arriva Giovanni Calvino, che fa di Ginevra la «Roma protestante»."
+    en: "Gathered in an assembly, the people swore to live by the Gospel and declared their city a republic. John Calvin arrived soon after and made Geneva the 'Protestant Rome'."
+
+- id: escalade
+  year: 1602
+  month: 12
+  category: history
+  source: https://en.wikipedia.org/wiki/L%27Escalade
+  title:
+    fr: "L'Escalade : Genève repousse les troupes de Savoie"
+    de: "Die Escalade: Genf schlägt die Savoyer zurück"
+    it: "L'Escalade: Ginevra respinge le truppe dei Savoia"
+    en: "The Escalade: Geneva drives back the Savoy troops"
+  explanation:
+    fr: "En pleine nuit, les soldats du duc de Savoie tentent d'escalader les murs de la ville, mais les Genevois les repoussent. La fête de l'Escalade, avec sa marmite en chocolat, rappelle chaque décembre cette victoire."
+    de: "Mitten in der Nacht versuchen Soldaten des Herzogs von Savoyen, die Stadtmauern zu erklettern, doch die Genfer schlagen sie zurück. Das Fest der Escalade mit seinem Schokoladetopf erinnert jeden Dezember daran."
+    it: "Nel cuore della notte, i soldati del duca di Savoia tentano di scalare le mura della città, ma i ginevrini li respingono. La festa dell'Escalade, con la sua pentola di cioccolato, ricorda ogni dicembre questa vittoria."
+    en: "In the middle of the night, the Duke of Savoy's soldiers tried to climb the city walls, but the Genevans drove them back. Every December, the Escalade festival and its chocolate cauldron recall the victory."
+
+- id: westphalia
+  year: 1648
+  month: 10
+  category: politics
+  source: https://en.wikipedia.org/wiki/Peace_of_Westphalia
+  title:
+    fr: "Les traités de Westphalie : la Suisse indépendante"
+    de: "Westfälischer Friede: Die Schweiz wird unabhängig"
+    it: "La pace di Vestfalia riconosce l'indipendenza svizzera"
+    en: "The Peace of Westphalia recognises Swiss independence"
+  explanation:
+    fr: "Ces traités mettent fin à la guerre de Trente Ans en Europe. Grâce au maire de Bâle, Johann Rudolf Wettstein, la Confédération y obtient d'être reconnue indépendante du Saint-Empire."
+    de: "Diese Verträge beenden den Dreissigjährigen Krieg in Europa. Dank dem Basler Bürgermeister Johann Rudolf Wettstein wird die Eidgenossenschaft darin als unabhängig vom Heiligen Römischen Reich anerkannt."
+    it: "Questi trattati mettono fine alla guerra dei Trent'anni in Europa. Grazie al sindaco di Basilea Johann Rudolf Wettstein, la Confederazione vi ottiene il riconoscimento dell'indipendenza dal Sacro Romano Impero."
+    en: "These treaties ended the Thirty Years' War in Europe. Thanks to Basel's mayor, Johann Rudolf Wettstein, the Confederation was recognised in them as independent from the Holy Roman Empire."
+
+- id: peasants-war
+  year: 1653
+  category: history
+  source: https://en.wikipedia.org/wiki/Swiss_peasant_war_of_1653
+  title:
+    fr: "La guerre des Paysans en Suisse"
+    de: "Der Schweizer Bauernkrieg"
+    it: "La guerra dei contadini in Svizzera"
+    en: "The Swiss Peasant War"
+  explanation:
+    fr: "Ruinés par la chute des prix après la guerre de Trente Ans et par une monnaie dévaluée, des paysans de Lucerne, Berne, Soleure et Bâle se révoltent contre les villes. Le soulèvement est écrasé et ses chefs exécutés."
+    de: "Ruiniert vom Preiszerfall nach dem Dreissigjährigen Krieg und von einer abgewerteten Währung erheben sich Bauern aus Luzern, Bern, Solothurn und Basel gegen die Städte. Der Aufstand wird niedergeschlagen, seine Anführer hingerichtet."
+    it: "Rovinati dal crollo dei prezzi dopo la guerra dei Trent'anni e da una moneta svalutata, i contadini di Lucerna, Berna, Soletta e Basilea si ribellano alle città. La rivolta viene repressa e i suoi capi giustiziati."
+    en: "Ruined by falling prices after the Thirty Years' War and by a devalued currency, peasants from Lucerne, Bern, Solothurn and Basel rose against the cities. The uprising was crushed and its leaders executed."
+
+- id: euler
+  year: 1707
+  month: 4
+  day: 15
+  category: science
+  source: https://en.wikipedia.org/wiki/Leonhard_Euler
+  title:
+    fr: "Naissance du mathématicien Leonhard Euler à Bâle"
+    de: "Der Mathematiker Leonhard Euler wird in Basel geboren"
+    it: "Nasce a Basilea il matematico Leonhard Euler"
+    en: "Mathematician Leonhard Euler is born in Basel"
+  explanation:
+    fr: "Euler est l'un des plus grands mathématiciens de l'histoire. Il a passé l'essentiel de sa carrière à Saint-Pétersbourg et à Berlin, et son portrait figurait sur l'ancien billet de 10 francs."
+    de: "Euler gehört zu den grössten Mathematikern der Geschichte. Er verbrachte den Grossteil seiner Laufbahn in Sankt Petersburg und Berlin; sein Porträt war auf der früheren Zehnfrankennote."
+    it: "Euler è uno dei più grandi matematici della storia. Ha trascorso gran parte della sua carriera a San Pietroburgo e a Berlino, e il suo ritratto era sulla vecchia banconota da 10 franchi."
+    en: "Euler is one of the greatest mathematicians in history. He spent most of his career in Saint Petersburg and Berlin, and his portrait was on the old 10-franc note."
+
+- id: rousseau
+  year: 1712
+  month: 6
+  day: 28
+  category: culture
+  source: https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau
+  title:
+    fr: "Naissance de Jean-Jacques Rousseau à Genève"
+    de: "Jean-Jacques Rousseau wird in Genf geboren"
+    it: "Nasce a Ginevra Jean-Jacques Rousseau"
+    en: "Jean-Jacques Rousseau is born in Geneva"
+  explanation:
+    fr: "Philosophe et écrivain, Rousseau signe « citoyen de Genève ». Son Contrat social, sur la souveraineté du peuple, inspire la Révolution française."
+    de: "Der Philosoph und Schriftsteller unterzeichnet als «Bürger von Genf». Sein Gesellschaftsvertrag über die Souveränität des Volkes inspiriert die Französische Revolution."
+    it: "Filosofo e scrittore, Rousseau si firma «cittadino di Ginevra». Il suo Contratto sociale, sulla sovranità del popolo, ispira la Rivoluzione francese."
+    en: "The philosopher and writer signed his works 'citizen of Geneva'. His Social Contract, on the sovereignty of the people, inspired the French Revolution."
+
+- id: helvetic-republic
+  year: 1798
+  month: 4
+  day: 12
+  category: politics
+  source: https://en.wikipedia.org/wiki/Helvetic_Republic
+  title:
+    fr: "Proclamation de la République helvétique"
+    de: "Die Helvetische Republik wird ausgerufen"
+    it: "Viene proclamata la Repubblica elvetica"
+    en: "The Helvetic Republic is proclaimed"
+  explanation:
+    fr: "Après l'invasion française, l'ancienne Confédération laisse place à un État centralisé, « un et indivisible », sur le modèle de la France. Il apporte l'égalité devant la loi mais reste impopulaire et ne dure que cinq ans."
+    de: "Nach dem französischen Einmarsch weicht die alte Eidgenossenschaft einem zentralistischen Einheitsstaat nach französischem Vorbild. Er bringt die Rechtsgleichheit, bleibt aber unbeliebt und hält nur fünf Jahre."
+    it: "Dopo l'invasione francese, la vecchia Confederazione lascia il posto a uno Stato centralizzato, «uno e indivisibile», sul modello francese. Porta l'uguaglianza davanti alla legge ma resta impopolare e dura solo cinque anni."
+    en: "After the French invasion, the old Confederation gave way to a centralised state, 'one and indivisible', modelled on France. It brought equality before the law but stayed unpopular and lasted only five years."
+
+- id: act-of-mediation
+  year: 1803
+  month: 2
+  day: 19
+  category: politics
+  source: https://en.wikipedia.org/wiki/Act_of_Mediation
+  title:
+    fr: "L'Acte de médiation de Napoléon"
+    de: "Napoleons Mediationsakte"
+    it: "L'Atto di mediazione di Napoleone"
+    en: "Napoleon's Act of Mediation"
+  explanation:
+    fr: "Napoléon met fin à la République helvétique et rend leur pouvoir aux cantons. Six nouveaux cantons naissent, dont Vaud, le Tessin, l'Argovie et Saint-Gall."
+    de: "Napoleon beendet die Helvetische Republik und gibt den Kantonen ihre Macht zurück. Sechs neue Kantone entstehen, darunter Waadt, Tessin, Aargau und St. Gallen."
+    it: "Napoleone mette fine alla Repubblica elvetica e restituisce il potere ai cantoni. Nascono sei nuovi cantoni, tra cui Vaud, il Ticino, l'Argovia e San Gallo."
+    en: "Napoleon ended the Helvetic Republic and gave the cantons back their powers. Six new cantons were created, among them Vaud, Ticino, Aargau and St. Gallen."
+
+- id: neutrality
+  year: 1815
+  month: 11
+  day: 20
+  category: politics
+  source: https://en.wikipedia.org/wiki/Treaty_of_Paris_(1815)
+  title:
+    fr: "Les grandes puissances reconnaissent la neutralité suisse"
+    de: "Die Grossmächte anerkennen die Schweizer Neutralität"
+    it: "Le grandi potenze riconoscono la neutralità svizzera"
+    en: "The great powers recognise Swiss neutrality"
+  explanation:
+    fr: "Après la chute de Napoléon, les vainqueurs garantissent la neutralité perpétuelle de la Suisse. La même année, Genève, le Valais et Neuchâtel deviennent des cantons, et la Suisse prend ses frontières actuelles."
+    de: "Nach Napoleons Sturz garantieren die Sieger die immerwährende Neutralität der Schweiz. Im selben Jahr werden Genf, Wallis und Neuenburg Kantone, und die Schweiz erhält ihre heutigen Grenzen."
+    it: "Dopo la caduta di Napoleone, i vincitori garantiscono la neutralità perpetua della Svizzera. Lo stesso anno Ginevra, il Vallese e Neuchâtel diventano cantoni e la Svizzera assume i confini attuali."
+    en: "After Napoleon's fall, the victors guaranteed Switzerland's permanent neutrality. The same year, Geneva, Valais and Neuchâtel became cantons, and Switzerland took its present borders."
+
+- id: sonderbund
+  year: 1847
+  month: 11
+  category: history
+  source: https://en.wikipedia.org/wiki/Sonderbund_War
+  title:
+    fr: "La guerre du Sonderbund"
+    de: "Der Sonderbundskrieg"
+    it: "La guerra del Sonderbund"
+    en: "The Sonderbund War"
+  explanation:
+    fr: "Sept cantons catholiques et conservateurs forment une alliance séparée ; l'armée fédérale du général Dufour les bat en moins d'un mois. C'est la dernière guerre sur le sol suisse, et elle ouvre la voie à l'État fédéral."
+    de: "Sieben katholisch-konservative Kantone bilden einen Sonderbund; die eidgenössische Armee unter General Dufour besiegt sie in weniger als einem Monat. Es ist der letzte Krieg auf Schweizer Boden und ebnet den Weg zum Bundesstaat."
+    it: "Sette cantoni cattolici e conservatori formano un'alleanza separata; l'esercito federale del generale Dufour li sconfigge in meno di un mese. È l'ultima guerra sul suolo svizzero e apre la strada allo Stato federale."
+    en: "Seven Catholic and conservative cantons formed a separate alliance; the federal army under General Dufour defeated them in less than a month. It was the last war on Swiss soil, and it opened the way to the federal state."
+
+- id: federal-constitution
+  year: 1848
+  month: 9
+  day: 12
+  category: politics
+  source: https://de.wikipedia.org/wiki/Schweizer_Bundesverfassung_1848
+  title:
+    fr: "La première Constitution fédérale est adoptée"
+    de: "Die erste Bundesverfassung wird angenommen"
+    it: "Viene adottata la prima Costituzione federale"
+    en: "The first Federal Constitution is adopted"
+  explanation:
+    fr: "Après la guerre du Sonderbund, la Suisse passe d'une alliance de cantons à un État fédéral. La Constitution crée le Conseil fédéral et les deux chambres du Parlement, et Berne devient la ville fédérale."
+    de: "Nach dem Sonderbundskrieg wird die Schweiz von einem Bund der Kantone zu einem Bundesstaat. Die Verfassung schafft den Bundesrat und die beiden Parlamentskammern; Bern wird Bundesstadt."
+    it: "Dopo la guerra del Sonderbund, la Svizzera passa da un'alleanza di cantoni a uno Stato federale. La Costituzione crea il Consiglio federale e le due camere del Parlamento, e Berna diventa città federale."
+    en: "After the Sonderbund War, Switzerland changed from an alliance of cantons into a federal state. The constitution created the Federal Council and the two chambers of Parliament, and Bern became the federal city."
+
+- id: red-cross
+  year: 1863
+  month: 2
+  day: 17
+  category: humanitarian
+  source: https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross
+  title:
+    fr: "Fondation de la Croix-Rouge à Genève"
+    de: "Gründung des Roten Kreuzes in Genf"
+    it: "Fondazione della Croce Rossa a Ginevra"
+    en: "The Red Cross is founded in Geneva"
+  explanation:
+    fr: "Bouleversé par les blessés abandonnés de la bataille de Solférino, Henry Dunant fonde avec quatre Genevois un comité d'aide. Il deviendra le Comité international de la Croix-Rouge, et Dunant recevra le premier prix Nobel de la paix."
+    de: "Erschüttert von den verlassenen Verwundeten der Schlacht von Solferino gründet Henry Dunant mit vier Genfern ein Hilfskomitee. Daraus wird das Internationale Komitee vom Roten Kreuz; Dunant erhält den ersten Friedensnobelpreis."
+    it: "Sconvolto dai feriti abbandonati della battaglia di Solferino, Henry Dunant fonda con quattro ginevrini un comitato di soccorso. Diventerà il Comitato internazionale della Croce Rossa, e Dunant riceverà il primo premio Nobel per la pace."
+    en: "Shocked by the wounded left behind after the Battle of Solferino, Henry Dunant founded an aid committee with four other Genevans. It became the International Committee of the Red Cross, and Dunant received the first Nobel Peace Prize."
+
+- id: matterhorn
+  year: 1865
+  month: 7
+  day: 14
+  category: sport
+  source: https://en.wikipedia.org/wiki/First_ascent_of_the_Matterhorn
+  title:
+    fr: "Première ascension du Cervin"
+    de: "Erstbesteigung des Matterhorns"
+    it: "Prima ascensione del Cervino"
+    en: "First ascent of the Matterhorn"
+  explanation:
+    fr: "La cordée de l'Anglais Edward Whymper atteint le sommet depuis Zermatt. À la descente, une corde casse et quatre des sept alpinistes meurent ; le drame rend le Cervin célèbre dans le monde entier."
+    de: "Die Seilschaft des Engländers Edward Whymper erreicht den Gipfel von Zermatt aus. Beim Abstieg reisst ein Seil, vier der sieben Bergsteiger sterben; das Unglück macht das Matterhorn weltberühmt."
+    it: "La cordata dell'inglese Edward Whymper raggiunge la vetta partendo da Zermatt. In discesa una corda si spezza e quattro dei sette alpinisti muoiono; la tragedia rende il Cervino famoso in tutto il mondo."
+    en: "The party led by the Englishman Edward Whymper reached the summit from Zermatt. On the way down, a rope broke and four of the seven climbers died; the tragedy made the Matterhorn famous worldwide."
+
+- id: constitution-1874
+  year: 1874
+  month: 5
+  day: 29
+  category: politics
+  source: https://de.wikipedia.org/wiki/Totalrevision_der_Schweizer_Bundesverfassung_1874
+  title:
+    fr: "La Constitution révisée introduit le référendum"
+    de: "Die revidierte Verfassung führt das Referendum ein"
+    it: "La Costituzione riveduta introduce il referendum"
+    en: "The revised constitution introduces the referendum"
+  explanation:
+    fr: "La Constitution est entièrement révisée et donne plus de pouvoir à la Confédération. Elle introduit aussi le référendum facultatif : le peuple peut désormais voter sur une loi votée par le Parlement."
+    de: "Die Verfassung wird total revidiert und stärkt den Bund. Sie führt auch das fakultative Referendum ein: Das Volk kann nun über ein vom Parlament beschlossenes Gesetz abstimmen."
+    it: "La Costituzione viene interamente riveduta e rafforza la Confederazione. Introduce anche il referendum facoltativo: il popolo può ora votare su una legge approvata dal Parlamento."
+    en: "The constitution was fully revised and gave more power to the federal state. It also introduced the optional referendum: the people could now vote on a law passed by Parliament."
+
+- id: gotthard-rail
+  year: 1882
+  category: transport
+  source: https://en.wikipedia.org/wiki/Gotthard_Tunnel
+  title:
+    fr: "Ouverture du tunnel ferroviaire du Gothard"
+    de: "Eröffnung des Gotthard-Eisenbahntunnels"
+    it: "Apertura della galleria ferroviaria del San Gottardo"
+    en: "The Gotthard rail tunnel opens"
+  explanation:
+    fr: "Long de 15 kilomètres, c'est alors le plus long tunnel du monde, et il relie enfin le nord de l'Europe à l'Italie par le rail. Près de 200 ouvriers sont morts pendant sa construction."
+    de: "Mit 15 Kilometern ist er damals der längste Tunnel der Welt und verbindet Nordeuropa endlich per Bahn mit Italien. Beim Bau starben fast 200 Arbeiter."
+    it: "Lunga 15 chilometri, è allora la galleria più lunga del mondo e collega finalmente il nord Europa all'Italia in treno. Quasi 200 operai sono morti durante la costruzione."
+    en: "At 15 kilometres, it was then the longest tunnel in the world, and it finally linked northern Europe to Italy by rail. Nearly 200 workers died building it."
+
+
+- id: national-day
+  year: 1891
+  category: culture
+  source: https://en.wikipedia.org/wiki/Swiss_National_Day
+  title:
+    fr: "Le 1er août est fêté pour la première fois"
+    de: "Der 1. August wird zum ersten Mal gefeiert"
+    it: "Il 1° agosto viene festeggiato per la prima volta"
+    en: "1 August is celebrated for the first time"
+  explanation:
+    fr: "Pour les 600 ans du Pacte fédéral, la fondation de la Confédération est fêtée le 1er août. La fête devient annuelle peu après, mais le 1er août n'est un jour férié dans toute la Suisse que depuis 1994."
+    de: "Zum 600-Jahr-Jubiläum des Bundesbriefs wird die Gründung der Eidgenossenschaft am 1. August gefeiert. Bald wird das Fest jährlich, ein landesweiter Feiertag ist der 1. August aber erst seit 1994."
+    it: "Per i 600 anni del Patto federale, la fondazione della Confederazione viene festeggiata il 1° agosto. La festa diventa presto annuale, ma il 1° agosto è giorno festivo in tutta la Svizzera solo dal 1994."
+    en: "For the 600th anniversary of the Federal Charter, the founding of the Confederation was celebrated on 1 August. The celebration soon became yearly, but 1 August has only been a public holiday across Switzerland since 1994."
+
+- id: sbb
+  year: 1902
+  category: transport
+  source: https://en.wikipedia.org/wiki/Swiss_Federal_Railways
+  title:
+    fr: "Les Chemins de fer fédéraux (CFF) commencent à rouler"
+    de: "Die Bundesbahnen (SBB) nehmen den Betrieb auf"
+    it: "Le Ferrovie federali svizzere (FFS) entrano in servizio"
+    en: "The Swiss Federal Railways (SBB) start running"
+  explanation:
+    fr: "Après un vote populaire, la Confédération rachète les grandes compagnies privées de chemin de fer. Les CFF naissent ainsi et deviennent l'un des réseaux les plus denses du monde."
+    de: "Nach einer Volksabstimmung kauft der Bund die grossen privaten Bahngesellschaften auf. So entstehen die SBB, die eines der dichtesten Bahnnetze der Welt betreiben."
+    it: "Dopo un voto popolare, la Confederazione riacquista le grandi compagnie ferroviarie private. Nascono così le FFS, che gestiscono una delle reti più dense del mondo."
+    en: "After a popular vote, the federal state bought up the large private railway companies. This is how SBB was born; it now runs one of the densest rail networks in the world."
+
+- id: einstein-relativity
+  year: 1905
+  category: science
+  source: https://en.wikipedia.org/wiki/Annus_mirabilis_papers
+  title:
+    fr: "À Berne, Einstein publie la relativité restreinte"
+    de: "In Bern veröffentlicht Einstein die Relativitätstheorie"
+    it: "A Berna, Einstein pubblica la relatività ristretta"
+    en: "In Bern, Einstein publishes special relativity"
+  explanation:
+    fr: "Employé à l'Office des brevets de Berne, Albert Einstein publie quatre articles qui changent la physique, dont celui sur la relativité restreinte. On parle de son « année miraculeuse »."
+    de: "Als Angestellter des Patentamts in Bern veröffentlicht Albert Einstein vier Artikel, die die Physik verändern, darunter jenen über die spezielle Relativitätstheorie. Man nennt es sein «Wunderjahr»."
+    it: "Impiegato all'Ufficio dei brevetti di Berna, Albert Einstein pubblica quattro articoli che cambiano la fisica, tra cui quello sulla relatività ristretta. Si parla del suo «anno miracoloso»."
+    en: "While working at the patent office in Bern, Albert Einstein published four papers that changed physics, including the one on special relativity. It is known as his 'miracle year'."
+
+- id: jungfraujoch
+  year: 1912
+  category: transport
+  source: https://en.wikipedia.org/wiki/Jungfrau_Railway
+  title:
+    fr: "Le train de la Jungfrau atteint le Jungfraujoch"
+    de: "Die Jungfraubahn erreicht das Jungfraujoch"
+    it: "Il treno della Jungfrau raggiunge lo Jungfraujoch"
+    en: "The Jungfrau Railway reaches the Jungfraujoch"
+  explanation:
+    fr: "Après seize ans de travaux, surtout dans un tunnel creusé dans l'Eiger et le Mönch, le train arrive au col entre le Mönch et la Jungfrau. Sa gare est encore aujourd'hui la plus haute d'Europe."
+    de: "Nach sechzehn Jahren Bauzeit, vor allem in einem Tunnel durch Eiger und Mönch, erreicht die Bahn den Sattel zwischen Mönch und Jungfrau. Ihr Bahnhof ist bis heute der höchste Europas."
+    it: "Dopo sedici anni di lavori, soprattutto in una galleria scavata nell'Eiger e nel Mönch, il treno arriva al colle tra il Mönch e la Jungfrau. La sua stazione è ancora oggi la più alta d'Europa."
+    en: "After sixteen years of work, mostly in a tunnel dug through the Eiger and the Mönch, the train reached the saddle between the Mönch and the Jungfrau. Its station is still the highest in Europe."
+
+- id: general-strike
+  year: 1918
+  month: 11
+  category: politics
+  source: https://en.wikipedia.org/wiki/1918_Swiss_general_strike
+  title:
+    fr: "La grève générale paralyse la Suisse"
+    de: "Der Landesstreik legt die Schweiz lahm"
+    it: "Lo sciopero generale paralizza la Svizzera"
+    en: "The general strike paralyses Switzerland"
+  explanation:
+    fr: "À la fin de la Première Guerre mondiale, environ 250 000 ouvriers cessent le travail pendant trois jours ; l'armée intervient et la grève s'arrête. Plusieurs revendications sont réalisées ensuite, comme la semaine de 48 heures et l'AVS des décennies plus tard."
+    de: "Am Ende des Ersten Weltkriegs legen rund 250 000 Arbeiter drei Tage lang die Arbeit nieder; die Armee greift ein, der Streik wird abgebrochen. Mehrere Forderungen werden später erfüllt, etwa die 48-Stunden-Woche und Jahrzehnte danach die AHV."
+    it: "Alla fine della Prima guerra mondiale, circa 250 000 operai smettono di lavorare per tre giorni; interviene l'esercito e lo sciopero termina. Diverse rivendicazioni vengono poi realizzate, come la settimana di 48 ore e, decenni dopo, l'AVS."
+    en: "At the end of the First World War, about 250,000 workers stopped work for three days; the army stepped in and the strike ended. Several demands came true later, such as the 48-hour week and, decades on, the old-age pension."
+
+- id: league-of-nations
+  year: 1920
+  month: 11
+  day: 15
+  category: politics
+  source: https://en.wikipedia.org/wiki/League_of_Nations
+  title:
+    fr: "La Société des Nations siège pour la première fois à Genève"
+    de: "Der Völkerbund tagt zum ersten Mal in Genf"
+    it: "Prima assemblea della Società delle Nazioni a Ginevra"
+    en: "The League of Nations' assembly meets in Geneva"
+  explanation:
+    fr: "Créée après la Première Guerre mondiale pour préserver la paix, la Société des Nations installe son siège à Genève. Son palais accueille aujourd'hui l'Office des Nations unies."
+    de: "Der nach dem Ersten Weltkrieg zur Friedenssicherung gegründete Völkerbund hat seinen Sitz in Genf. In seinem Palast befindet sich heute das Büro der Vereinten Nationen."
+    it: "Creata dopo la Prima guerra mondiale per preservare la pace, la Società delle Nazioni ha sede a Ginevra. Il suo palazzo ospita oggi l'Ufficio delle Nazioni Unite."
+    en: "Created after the First World War to keep the peace, the League of Nations had its seat in Geneva. Its palace now houses the United Nations Office."
+
+- id: st-moritz-olympics
+  year: 1928
+  month: 2
+  category: sport
+  source: https://en.wikipedia.org/wiki/1928_Winter_Olympics
+  title:
+    fr: "Les Jeux olympiques d'hiver à Saint-Moritz"
+    de: "Die Olympischen Winterspiele in St. Moritz"
+    it: "I Giochi olimpici invernali a St. Moritz"
+    en: "The Winter Olympics come to St. Moritz"
+  explanation:
+    fr: "La station grisonne accueille les deuxièmes Jeux d'hiver de l'histoire, les premiers en Suisse. Saint-Moritz les organisera une seconde fois vingt ans plus tard."
+    de: "Der Bündner Ferienort empfängt die zweiten Winterspiele der Geschichte, die ersten in der Schweiz. Zwanzig Jahre später richtet St. Moritz sie ein zweites Mal aus."
+    it: "La località grigionese ospita i secondi Giochi invernali della storia, i primi in Svizzera. St. Moritz li organizzerà una seconda volta vent'anni dopo."
+    en: "The Graubünden resort hosted the second Winter Games in history, the first in Switzerland. St. Moritz hosted them again twenty years later."
+
+- id: labour-peace
+  year: 1937
+  month: 7
+  day: 19
+  category: economy
+  source: https://de.wikipedia.org/wiki/Arbeitsfrieden
+  title:
+    fr: "La paix du travail est signée dans l'industrie des machines"
+    de: "Das Friedensabkommen der Metallindustrie wird unterzeichnet"
+    it: "Viene firmata la pace del lavoro nella metalmeccanica"
+    en: "The labour peace agreement is signed in the machine industry"
+  explanation:
+    fr: "Patrons et syndicats de la métallurgie s'engagent à régler leurs conflits par la négociation plutôt que par la grève. Cet accord marque durablement les relations de travail en Suisse, où les grèves restent rares."
+    de: "Arbeitgeber und Gewerkschaften der Metallindustrie verpflichten sich, Konflikte durch Verhandlungen statt Streiks zu lösen. Das Abkommen prägt die Arbeitsbeziehungen in der Schweiz, wo Streiks selten bleiben."
+    it: "Padroni e sindacati della metallurgia si impegnano a risolvere i conflitti con la trattativa invece che con lo sciopero. L'accordo segna a lungo i rapporti di lavoro in Svizzera, dove gli scioperi restano rari."
+    en: "Employers and unions in the metal industry agreed to settle disputes by negotiation rather than strikes. The agreement shaped Swiss labour relations for decades, and strikes have stayed rare."
+
+- id: rutli-report
+  year: 1940
+  month: 7
+  day: 25
+  category: history
+  source: https://de.wikipedia.org/wiki/R%C3%BCtlirapport
+  title:
+    fr: "Le général Guisan réunit ses officiers au Grütli"
+    de: "General Guisan versammelt seine Offiziere auf dem Rütli"
+    it: "Il generale Guisan riunisce i suoi ufficiali sul Grütli"
+    en: "General Guisan gathers his officers on the Rütli meadow"
+  explanation:
+    fr: "Alors que la France vient de tomber et que la Suisse est encerclée, le général affirme la volonté de résister. Il présente le Réduit : l'armée se retranchera dans les Alpes en cas d'invasion."
+    de: "Frankreich ist gefallen, die Schweiz eingekreist: Der General bekräftigt den Willen zum Widerstand. Er stellt das Réduit vor, in das sich die Armee bei einem Angriff in die Alpen zurückziehen soll."
+    it: "Con la Francia appena caduta e la Svizzera accerchiata, il generale afferma la volontà di resistere. Presenta il Ridotto: in caso d'invasione l'esercito si ritirerà nelle Alpi."
+    en: "With France just defeated and Switzerland surrounded, the general affirmed the will to resist. He presented the Réduit: in case of invasion, the army would withdraw into the Alps."
+
+- id: cern
+  year: 1954
+  month: 9
+  day: 29
+  category: science
+  source: https://en.wikipedia.org/wiki/CERN
+  title:
+    fr: "Naissance du CERN près de Genève"
+    de: "Das CERN bei Genf wird gegründet"
+    it: "Nasce il CERN vicino a Ginevra"
+    en: "CERN is founded near Geneva"
+  explanation:
+    fr: "Douze pays d'Europe de l'Ouest ratifient la convention qui crée ce laboratoire de physique des particules. C'est au CERN que le Web a été inventé, et que le boson de Higgs a été découvert."
+    de: "Zwölf westeuropäische Länder ratifizieren das Abkommen, das dieses Labor für Teilchenphysik gründet. Am CERN wurde das Web erfunden und das Higgs-Boson entdeckt."
+    it: "Dodici paesi dell'Europa occidentale ratificano la convenzione che crea questo laboratorio di fisica delle particelle. Al CERN è stato inventato il Web ed è stato scoperto il bosone di Higgs."
+    en: "Twelve Western European countries ratified the convention creating this particle physics laboratory. The Web was invented at CERN, and the Higgs boson was discovered there."
+
+- id: first-motorway
+  year: 1955
+  category: transport
+  source: https://en.wikipedia.org/wiki/Motorways_of_Switzerland
+  title:
+    fr: "La première autoroute de Suisse, près de Lucerne"
+    de: "Die erste Autobahn der Schweiz, bei Luzern"
+    it: "La prima autostrada della Svizzera, vicino a Lucerna"
+    en: "Switzerland's first motorway, near Lucerne"
+  explanation:
+    fr: "Un court tronçon s'ouvre au sud de Lucerne, avant même que la Confédération ait un plan pour tout le pays. Le réseau national est décidé quelques années plus tard et compte aujourd'hui près de 2000 kilomètres."
+    de: "Ein kurzes Stück wird südlich von Luzern eröffnet, noch bevor der Bund einen Plan für das ganze Land hat. Das Nationalstrassennetz wird einige Jahre später beschlossen und misst heute fast 2000 Kilometer."
+    it: "Un breve tratto viene aperto a sud di Lucerna, prima ancora che la Confederazione abbia un piano per tutto il paese. La rete nazionale viene decisa qualche anno dopo e oggi conta quasi 2000 chilometri."
+    en: "A short stretch opened south of Lucerne, before the federal state even had a plan for the whole country. The national network was decided a few years later and is now almost 2,000 kilometres long."
+
+- id: grande-dixence
+  year: 1961
+  category: places
+  source: https://en.wikipedia.org/wiki/Grande_Dixence_Dam
+  title:
+    fr: "Le barrage de la Grande Dixence est achevé"
+    de: "Die Staumauer Grande Dixence wird fertiggestellt"
+    it: "Viene completata la diga della Grande Dixence"
+    en: "The Grande Dixence dam is completed"
+  explanation:
+    fr: "Au fond du val des Dix, en Valais, ce mur de béton de 285 mètres est le plus haut barrage-poids du monde. Il a fallu plus de dix ans de travaux pour le construire."
+    de: "Hinten im Val des Dix im Wallis ist diese 285 Meter hohe Betonmauer die höchste Gewichtsstaumauer der Welt. Der Bau dauerte über zehn Jahre."
+    it: "In fondo alla Val des Dix, in Vallese, questo muro di cemento di 285 metri è la diga a gravità più alta del mondo. Ci sono voluti più di dieci anni per costruirla."
+    en: "At the head of the Val des Dix in Valais, this 285-metre concrete wall is the tallest gravity dam in the world. It took more than ten years to build."
+
+- id: gotthard-road
+  year: 1980
+  month: 9
+  day: 5
+  category: transport
+  source: https://en.wikipedia.org/wiki/Gotthard_Road_Tunnel
+  title:
+    fr: "Ouverture du tunnel routier du Gothard"
+    de: "Eröffnung des Gotthard-Strassentunnels"
+    it: "Apertura della galleria stradale del San Gottardo"
+    en: "The Gotthard road tunnel opens"
+  explanation:
+    fr: "Long de près de 17 kilomètres, il permet aux voitures de traverser les Alpes toute l'année, sans passer par le col. Il est alors le plus long tunnel routier du monde."
+    de: "Der fast 17 Kilometer lange Tunnel erlaubt es Autos, die Alpen das ganze Jahr ohne Passfahrt zu durchqueren. Er ist damals der längste Strassentunnel der Welt."
+    it: "Lunga quasi 17 chilometri, permette alle auto di attraversare le Alpi tutto l'anno senza passare dal valico. È allora la galleria stradale più lunga del mondo."
+    en: "Almost 17 kilometres long, it let cars cross the Alps all year round without going over the pass. It was then the longest road tunnel in the world."
+
+- id: swatch
+  year: 1983
+  month: 3
+  day: 1
+  category: economy
+  source: https://en.wikipedia.org/wiki/Swatch
+  title:
+    fr: "Les premières Swatch sont présentées à Zurich"
+    de: "Die ersten Swatch-Uhren werden in Zürich vorgestellt"
+    it: "Vengono presentati a Zurigo i primi Swatch"
+    en: "The first Swatch watches are presented in Zurich"
+  explanation:
+    fr: "Face aux montres japonaises bon marché, l'horlogerie suisse est en crise. La Swatch, montre en plastique colorée et peu chère, l'aide à se relever."
+    de: "Die Schweizer Uhrenindustrie steckt wegen billiger japanischer Uhren in der Krise. Die Swatch, eine farbige und günstige Plastikuhr, hilft ihr wieder auf die Beine."
+    it: "Di fronte agli orologi giapponesi a basso prezzo, l'orologeria svizzera è in crisi. Lo Swatch, orologio di plastica colorato ed economico, la aiuta a riprendersi."
+    en: "Swiss watchmaking was in crisis, hit by cheap Japanese watches. The Swatch, a colourful and inexpensive plastic watch, helped it recover."
+
+- id: kopp
+  year: 1984
+  month: 10
+  day: 2
+  category: politics
+  source: https://en.wikipedia.org/wiki/Elisabeth_Kopp
+  title:
+    fr: "Elisabeth Kopp, première femme au Conseil fédéral"
+    de: "Elisabeth Kopp, erste Frau im Bundesrat"
+    it: "Elisabeth Kopp, prima donna in Consiglio federale"
+    en: "Elisabeth Kopp, first woman on the Federal Council"
+  explanation:
+    fr: "La Zurichoise libérale-radicale devient la première conseillère fédérale. Elle démissionne un peu plus de quatre ans plus tard, après avoir prévenu son mari d'une enquête qui le visait."
+    de: "Die Zürcher Freisinnige wird die erste Bundesrätin. Gut vier Jahre später tritt sie zurück, nachdem sie ihren Mann vor einer Untersuchung gewarnt hatte, die ihn betraf."
+    it: "La liberale radicale zurighese diventa la prima consigliera federale. Si dimette poco più di quattro anni dopo, per aver avvertito il marito di un'inchiesta che lo riguardava."
+    en: "The Zurich Liberal became the first woman Federal Councillor. She resigned just over four years later, after warning her husband about an investigation that concerned him."
+
+- id: schweizerhalle
+  year: 1986
+  month: 11
+  day: 1
+  category: environment
+  source: https://en.wikipedia.org/wiki/Sandoz_chemical_spill
+  title:
+    fr: "Incendie chimique de Schweizerhalle, le Rhin devient rouge"
+    de: "Chemiebrand in Schweizerhalle, der Rhein färbt sich rot"
+    it: "Incendio chimico a Schweizerhalle, il Reno diventa rosso"
+    en: "Chemical fire at Schweizerhalle turns the Rhine red"
+  explanation:
+    fr: "Un entrepôt de Sandoz près de Bâle brûle ; l'eau des pompiers emporte des tonnes de produits toxiques dans le Rhin. Les poissons meurent sur des centaines de kilomètres, et la protection du fleuve est renforcée."
+    de: "Ein Lager von Sandoz bei Basel brennt; das Löschwasser schwemmt Tonnen giftiger Stoffe in den Rhein. Auf Hunderten von Kilometern sterben die Fische, der Schutz des Flusses wird danach verstärkt."
+    it: "Un magazzino della Sandoz vicino a Basilea brucia; l'acqua dei pompieri trascina tonnellate di sostanze tossiche nel Reno. I pesci muoiono per centinaia di chilometri e la protezione del fiume viene rafforzata."
+    en: "A Sandoz warehouse near Basel caught fire; the firefighting water washed tonnes of toxic chemicals into the Rhine. Fish died for hundreds of kilometres, and protection of the river was strengthened."
+
+- id: army-abolition
+  year: 1989
+  month: 11
+  day: 26
+  category: votes
+  source: https://en.wikipedia.org/wiki/Group_for_a_Switzerland_without_an_Army
+  title:
+    fr: "Plus d'un tiers des votants veulent supprimer l'armée"
+    de: "Über ein Drittel der Stimmenden will die Armee abschaffen"
+    it: "Più di un terzo dei votanti vuole abolire l'esercito"
+    en: "Over a third of voters want to abolish the army"
+  explanation:
+    fr: "L'initiative pour une Suisse sans armée est rejetée, mais avec un oui bien plus fort que prévu. Ce résultat surprend le pays et ouvre un débat sur la place de l'armée après la guerre froide."
+    de: "Die Initiative für eine Schweiz ohne Armee wird abgelehnt, aber mit viel mehr Ja-Stimmen als erwartet. Das Ergebnis überrascht das Land und öffnet nach dem Kalten Krieg eine Debatte über die Armee."
+    it: "L'iniziativa per una Svizzera senza esercito viene respinta, ma con molti più sì del previsto. Il risultato sorprende il paese e apre un dibattito sul ruolo dell'esercito dopo la guerra fredda."
+    en: "The initiative for a Switzerland without an army was rejected, but with far more yes votes than expected. The result surprised the country and opened a debate on the army's role after the Cold War."
+
+- id: ahv-vote
+  year: 1947
+  month: 7
+  day: 6
+  category: votes
+  source: https://de.wikipedia.org/wiki/Alters-_und_Hinterlassenenversicherung
+  title:
+    fr: "Le peuple accepte l'AVS"
+    de: "Das Volk nimmt die AHV an"
+    it: "Il popolo accetta l'AVS"
+    en: "Voters approve the old-age pension (AHV/AVS)"
+  explanation:
+    fr: "Avec 80 % de oui, l'assurance vieillesse et survivants est enfin acceptée, près de trente ans après la grève générale qui la réclamait. Elle reste aujourd'hui le premier pilier des retraites."
+    de: "Mit 80 Prozent Ja wird die Alters- und Hinterlassenenversicherung endlich angenommen, fast dreissig Jahre nach dem Landesstreik, der sie gefordert hatte. Sie ist bis heute die erste Säule der Altersvorsorge."
+    it: "Con l'80 % di sì l'assicurazione vecchiaia e superstiti viene finalmente accettata, quasi trent'anni dopo lo sciopero generale che la chiedeva. È ancora oggi il primo pilastro delle pensioni."
+    en: "With 80% yes, the old-age and survivors' insurance was finally approved, nearly thirty years after the general strike had demanded it. It is still the first pillar of Swiss pensions."
+
+- id: magic-formula
+  year: 1959
+  category: politics
+  source: https://en.wikipedia.org/wiki/Magic_formula_(Swiss_politics)
+  title:
+    fr: "La « formule magique » partage le Conseil fédéral"
+    de: "Die «Zauberformel» teilt den Bundesrat auf"
+    it: "La «formula magica» si spartisce il Consiglio federale"
+    en: "The 'magic formula' shares out the Federal Council"
+  explanation:
+    fr: "Les quatre plus grands partis se répartissent les sept sièges du gouvernement selon leur force : 2-2-2-1. Cette règle non écrite dure plus de quarante ans sans changer."
+    de: "Die vier grössten Parteien teilen die sieben Regierungssitze nach ihrer Stärke auf: 2-2-2-1. Diese ungeschriebene Regel bleibt über vierzig Jahre unverändert."
+    it: "I quattro partiti più grandi si dividono i sette seggi del governo secondo la loro forza: 2-2-2-1. Questa regola non scritta dura più di quarant'anni senza cambiare."
+    en: "The four largest parties shared the government's seven seats according to their strength: 2-2-2-1. The unwritten rule lasted more than forty years unchanged."
+
+- id: expo-lausanne
+  year: 1964
+  category: culture
+  source: https://en.wikipedia.org/wiki/Expo_64
+  title:
+    fr: "L'Exposition nationale s'installe à Lausanne-Vidy"
+    de: "Die Landesausstellung findet in Lausanne-Vidy statt"
+    it: "L'Esposizione nazionale si tiene a Losanna-Vidy"
+    en: "The Swiss national exhibition opens at Lausanne-Vidy"
+  explanation:
+    fr: "Au bord du Léman, cette grande exposition présente une Suisse moderne et ouverte. Le mésoscaphe, un sous-marin construit par Jacques Piccard, y emmène des visiteurs sous le lac."
+    de: "Am Genfersee zeigt die grosse Ausstellung eine moderne und offene Schweiz. Das Mesoskaph, ein von Jacques Piccard gebautes U-Boot, bringt Besucher unter die Oberfläche des Sees."
+    it: "Sulle rive del Lemano, la grande esposizione presenta una Svizzera moderna e aperta. Il mesoscafo, un sottomarino costruito da Jacques Piccard, porta i visitatori sotto il lago."
+    en: "On the shore of Lake Geneva, the great exhibition showed a modern, open Switzerland. The mesoscaphe, a submarine built by Jacques Piccard, took visitors beneath the lake."
+
+- id: montreux-jazz
+  year: 1967
+  category: culture
+  source: https://en.wikipedia.org/wiki/Montreux_Jazz_Festival
+  title:
+    fr: "Premier Montreux Jazz Festival"
+    de: "Erstes Montreux Jazz Festival"
+    it: "Primo Montreux Jazz Festival"
+    en: "The first Montreux Jazz Festival"
+  explanation:
+    fr: "Claude Nobs fonde le festival sur la Riviera vaudoise, avec l'aide du label américain Atlantic. Il devient l'un des festivals de musique les plus connus du monde."
+    de: "Claude Nobs gründet das Festival an der Waadtländer Riviera, mit Hilfe des amerikanischen Labels Atlantic. Es wird eines der bekanntesten Musikfestivals der Welt."
+    it: "Claude Nobs fonda il festival sulla Riviera vodese, con l'aiuto dell'etichetta americana Atlantic. Diventa uno dei festival musicali più famosi del mondo."
+    en: "Claude Nobs founded the festival on the Vaud Riviera, with help from the American label Atlantic. It became one of the best-known music festivals in the world."
+
+- id: globus-riot
+  year: 1968
+  month: 6
+  day: 29
+  category: history
+  source: https://de.wikipedia.org/wiki/Globuskrawall
+  title:
+    fr: "L'émeute du Globus à Zurich"
+    de: "Der Globuskrawall in Zürich"
+    it: "La rivolta del Globus a Zurigo"
+    en: "The Globus riot in Zurich"
+  explanation:
+    fr: "Des jeunes qui réclament un centre autonome dans l'ancien grand magasin Globus affrontent la police. Cette nuit violente est le moment fort de Mai 68 en Suisse."
+    de: "Jugendliche, die im ehemaligen Globus-Provisorium ein autonomes Zentrum fordern, liefern sich Strassenschlachten mit der Polizei. Diese Nacht ist der Höhepunkt der 68er-Bewegung in der Schweiz."
+    it: "Giovani che chiedono un centro autonomo nell'ex grande magazzino Globus si scontrano con la polizia. Questa notte violenta è il culmine del Sessantotto in Svizzera."
+    en: "Young people demanding an autonomous youth centre in the former Globus department store clashed with the police. The violent night was the high point of 1968 protests in Switzerland."
+
+- id: schwarzenbach
+  year: 1970
+  month: 6
+  day: 7
+  category: votes
+  source: https://de.wikipedia.org/wiki/Volksabstimmungen_in_der_Schweiz_1970
+  title:
+    fr: "Le peuple rejette l'initiative Schwarzenbach"
+    de: "Das Volk lehnt die Schwarzenbach-Initiative ab"
+    it: "Il popolo respinge l'iniziativa Schwarzenbach"
+    en: "Voters reject the Schwarzenbach initiative"
+  explanation:
+    fr: "L'initiative voulait limiter à 10 % la part d'étrangers dans chaque canton, ce qui aurait forcé des centaines de milliers d'Italiens et d'Espagnols à partir. Elle est refusée, mais de peu, avec une participation record."
+    de: "Die Initiative wollte den Ausländeranteil in jedem Kanton auf 10 Prozent begrenzen; Hunderttausende Italiener und Spanier hätten gehen müssen. Sie wird abgelehnt, aber knapp und bei Rekordbeteiligung."
+    it: "L'iniziativa voleva limitare al 10 % la quota di stranieri in ogni cantone, costringendo centinaia di migliaia di italiani e spagnoli a partire. Viene respinta, ma di poco e con una partecipazione record."
+    en: "The initiative wanted to cap foreigners at 10% of each canton's population, which would have forced hundreds of thousands of Italians and Spaniards to leave. It was rejected, but narrowly, on a record turnout."
+
+- id: canton-jura
+  year: 1979
+  category: politics
+  source: https://en.wikipedia.org/wiki/Canton_of_Jura
+  title:
+    fr: "Le Jura devient le 26e canton suisse"
+    de: "Der Jura wird der 26. Kanton der Schweiz"
+    it: "Il Giura diventa il 26° cantone svizzero"
+    en: "Jura becomes the 26th Swiss canton"
+  explanation:
+    fr: "Après des décennies de lutte pour se séparer de Berne, une partie du Jura francophone obtient son propre canton. C'est le plus récent de Suisse."
+    de: "Nach jahrzehntelangem Kampf um die Trennung von Bern erhält ein Teil des französischsprachigen Juras einen eigenen Kanton. Er ist der jüngste der Schweiz."
+    it: "Dopo decenni di lotta per separarsi da Berna, una parte del Giura francofono ottiene il proprio cantone. È il più recente della Svizzera."
+    en: "After decades of struggle to separate from Bern, part of the French-speaking Jura got its own canton. It is the newest in Switzerland."
+
+- id: women-vote-federal
+  year: 1971
+  month: 2
+  day: 7
+  category: votes
+  source: https://en.wikipedia.org/wiki/1971_Swiss_women%27s_suffrage_referendum
+  title:
+    fr: "Les hommes suisses accordent le droit de vote aux femmes"
+    de: "Die Schweizer Männer geben den Frauen das Stimmrecht"
+    it: "Gli uomini svizzeri danno il diritto di voto alle donne"
+    en: "Swiss men give women the right to vote"
+  explanation:
+    fr: "Par deux voix contre une, les hommes acceptent le droit de vote et d'éligibilité des femmes au niveau fédéral, après un premier refus en 1959. Le dernier canton, Appenzell Rhodes-Intérieures, n'y sera contraint par le Tribunal fédéral qu'en 1990."
+    de: "Mit zwei zu eins Stimmen nehmen die Männer das Stimm- und Wahlrecht der Frauen auf Bundesebene an, nach einem ersten Nein 1959. Der letzte Kanton, Appenzell Innerrhoden, wurde erst 1990 vom Bundesgericht dazu gezwungen."
+    it: "Con due voti contro uno, gli uomini accettano il diritto di voto e di eleggibilità delle donne a livello federale, dopo un primo rifiuto nel 1959. L'ultimo cantone, Appenzello Interno, vi fu costretto dal Tribunale federale solo nel 1990."
+    en: "By two votes to one, men approved women's right to vote and stand for election at federal level, after a first refusal in 1959. The last canton, Appenzell Innerrhoden, was only forced to follow by the Federal Supreme Court in 1990."
+
+- id: breitling-orbiter
+  year: 1999
+  month: 3
+  day: 21
+  category: science
+  source: https://en.wikipedia.org/wiki/Breitling_Orbiter
+  title:
+    fr: "Bertrand Piccard boucle le premier tour du monde en ballon"
+    de: "Bertrand Piccard schafft die erste Ballonfahrt um die Welt"
+    it: "Bertrand Piccard compie il primo giro del mondo in pallone"
+    en: "Bertrand Piccard flies round the world in a balloon"
+  explanation:
+    fr: "Le Vaudois et le Britannique Brian Jones atterrissent en Égypte après presque 20 jours sans escale. Piccard fera plus tard le tour du monde dans l'avion solaire Solar Impulse."
+    de: "Der Waadtländer und der Brite Brian Jones landen nach fast 20 Tagen ohne Zwischenhalt in Ägypten. Später umrundet Piccard die Welt auch im Solarflugzeug Solar Impulse."
+    it: "Il vodese e il britannico Brian Jones atterrano in Egitto dopo quasi 20 giorni senza scalo. Più tardi Piccard farà il giro del mondo anche con l'aereo solare Solar Impulse."
+    en: "The Vaud native and the Briton Brian Jones landed in Egypt after almost 20 days non-stop. Piccard later flew round the world again in the Solar Impulse solar plane."
+
+- id: swissair-grounding
+  year: 2001
+  month: 10
+  day: 2
+  category: economy
+  source: https://en.wikipedia.org/wiki/Swissair
+  title:
+    fr: "Grounding : les avions de Swissair restent au sol"
+    de: "Grounding: Die Flugzeuge der Swissair bleiben am Boden"
+    it: "Grounding: gli aerei di Swissair restano a terra"
+    en: "Grounding: Swissair's planes stay on the ground"
+  explanation:
+    fr: "Endettée et privée de crédit par les banques, la compagnie nationale ne peut plus payer son carburant. Toute sa flotte est clouée au sol, un choc pour le pays ; Swiss naît sur ses restes."
+    de: "Verschuldet und ohne Kredit der Banken kann die Nationalairline ihr Kerosin nicht mehr bezahlen. Die ganze Flotte bleibt am Boden, ein Schock für das Land; aus den Resten entsteht die Swiss."
+    it: "Indebitata e senza più credito dalle banche, la compagnia nazionale non può più pagare il carburante. Tutta la flotta resta a terra, uno shock per il paese; sulle sue ceneri nasce Swiss."
+    en: "Deep in debt and cut off from bank credit, the national airline could no longer pay for its fuel. Its whole fleet was grounded, a shock for the country; Swiss was built from what remained."
+
+- id: lotschberg
+  year: 2007
+  month: 6
+  category: transport
+  source: https://en.wikipedia.org/wiki/L%C3%B6tschberg_Base_Tunnel
+  title:
+    fr: "Le tunnel de base du Lötschberg est achevé"
+    de: "Der Lötschberg-Basistunnel ist fertig"
+    it: "È completata la galleria di base del Lötschberg"
+    en: "The Lötschberg base tunnel is completed"
+  explanation:
+    fr: "Ce tunnel de 34 kilomètres sous les Alpes bernoises relie Frutigen au Valais. C'est le premier des grands tunnels de base des NLFA, avant celui du Gothard."
+    de: "Der 34 Kilometer lange Tunnel unter den Berner Alpen verbindet Frutigen mit dem Wallis. Er ist der erste der grossen NEAT-Basistunnel, vor dem Gotthard."
+    it: "Questa galleria di 34 chilometri sotto le Alpi bernesi collega Frutigen al Vallese. È la prima delle grandi gallerie di base di AlpTransit, prima di quella del San Gottardo."
+    en: "This 34-kilometre tunnel under the Bernese Alps links Frutigen to Valais. It was the first of the big NRLA base tunnels, before the Gotthard."
+
+- id: minarets
+  year: 2009
+  month: 11
+  day: 29
+  category: votes
+  source: https://en.wikipedia.org/wiki/2009_Swiss_minaret_referendum
+  title:
+    fr: "Le peuple interdit la construction de minarets"
+    de: "Das Volk verbietet den Bau von Minaretten"
+    it: "Il popolo vieta la costruzione di minareti"
+    en: "Voters ban the building of minarets"
+  explanation:
+    fr: "Une initiative pour interdire les nouveaux minarets est acceptée par 57 % des votants, contre l'avis du gouvernement et des sondages. Le résultat fait le tour du monde."
+    de: "Eine Initiative gegen neue Minarette wird mit 57 Prozent angenommen, gegen die Empfehlung der Regierung und entgegen den Umfragen. Das Ergebnis geht um die Welt."
+    it: "Un'iniziativa che vieta i nuovi minareti viene accettata dal 57 % dei votanti, contro il parere del governo e dei sondaggi. Il risultato fa il giro del mondo."
+    en: "An initiative banning new minarets was approved by 57% of voters, against the government's advice and the polls. The result made headlines around the world."
+
+- id: immigration-vote
+  year: 2014
+  month: 2
+  day: 9
+  category: votes
+  source: https://en.wikipedia.org/wiki/2014_Swiss_immigration_initiative
+  title:
+    fr: "Oui à l'initiative « contre l'immigration de masse »"
+    de: "Ja zur Masseneinwanderungsinitiative"
+    it: "Sì all'iniziativa «contro l'immigrazione di massa»"
+    en: "Yes to the initiative 'against mass immigration'"
+  explanation:
+    fr: "Une courte majorité du peuple et des cantons accepte de limiter l'immigration par des quotas. Le texte entre en conflit avec la libre circulation des personnes conclue avec l'Union européenne."
+    de: "Eine knappe Mehrheit von Volk und Ständen will die Zuwanderung mit Kontingenten begrenzen. Der Text steht im Widerspruch zur Personenfreizügigkeit mit der Europäischen Union."
+    it: "Una stretta maggioranza di popolo e cantoni accetta di limitare l'immigrazione con contingenti. Il testo è in conflitto con la libera circolazione delle persone concordata con l'Unione europea."
+    en: "A narrow majority of voters and cantons approved limiting immigration with quotas. The text clashed with the free movement of people agreed with the European Union."
+
+- id: franc-floor
+  year: 2015
+  month: 1
+  day: 15
+  category: economy
+  source: https://en.wikipedia.org/wiki/Swiss_franc
+  title:
+    fr: "La Banque nationale abandonne le taux plancher de l'euro"
+    de: "Die Nationalbank gibt den Euro-Mindestkurs auf"
+    it: "La Banca nazionale abbandona il cambio minimo con l'euro"
+    en: "The National Bank drops the minimum euro exchange rate"
+  explanation:
+    fr: "Depuis plus de trois ans, la BNS empêchait le franc de valoir plus que 1,20 franc pour un euro. Son abandon surprise fait bondir le franc en quelques minutes et secoue les marchés."
+    de: "Seit über drei Jahren hielt die SNB den Euro bei mindestens 1.20 Franken. Die überraschende Aufgabe lässt den Franken innert Minuten steigen und erschüttert die Märkte."
+    it: "Da più di tre anni la BNS manteneva l'euro ad almeno 1,20 franchi. L'abbandono a sorpresa fa salire il franco in pochi minuti e scuote i mercati."
+    en: "For more than three years, the SNB had kept the euro at no less than 1.20 francs. Dropping it by surprise sent the franc soaring within minutes and shook the markets."
+
+- id: gotthard-base
+  year: 2016
+  month: 6
+  day: 1
+  category: transport
+  source: https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel
+  title:
+    fr: "Inauguration du tunnel de base du Gothard"
+    de: "Einweihung des Gotthard-Basistunnels"
+    it: "Inaugurazione della galleria di base del San Gottardo"
+    en: "The Gotthard base tunnel is inaugurated"
+  explanation:
+    fr: "Avec 57 kilomètres, c'est le plus long tunnel ferroviaire du monde. Il passe sous les Alpes presque à plat et raccourcit le trajet entre Zurich et Milan."
+    de: "Mit 57 Kilometern ist er der längste Eisenbahntunnel der Welt. Er führt fast flach unter den Alpen hindurch und verkürzt die Reise zwischen Zürich und Mailand."
+    it: "Con 57 chilometri è la galleria ferroviaria più lunga del mondo. Passa sotto le Alpi quasi in piano e accorcia il viaggio tra Zurigo e Milano."
+    en: "At 57 kilometres, it is the longest railway tunnel in the world. It runs almost flat beneath the Alps and shortens the journey between Zurich and Milan."
+
+- id: covid-lockdown
+  year: 2020
+  month: 3
+  day: 16
+  category: health
+  source: https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Switzerland
+  title:
+    fr: "Covid-19 : la Suisse en situation extraordinaire"
+    de: "Covid-19: Die Schweiz in der ausserordentlichen Lage"
+    it: "Covid-19: la Svizzera in situazione straordinaria"
+    en: "Covid-19: Switzerland in an extraordinary situation"
+  explanation:
+    fr: "Pour la première fois depuis l'adoption de la loi sur les épidémies, le gouvernement prend les pleins pouvoirs sanitaires. Magasins, restaurants et écoles ferment pendant plusieurs semaines."
+    de: "Erstmals seit dem Epidemiengesetz übernimmt die Regierung die volle Verantwortung im Gesundheitsbereich. Läden, Restaurants und Schulen bleiben mehrere Wochen geschlossen."
+    it: "Per la prima volta dall'adozione della legge sulle epidemie, il governo assume i pieni poteri sanitari. Negozi, ristoranti e scuole chiudono per diverse settimane."
+    en: "For the first time under the Epidemics Act, the government took full emergency powers over health. Shops, restaurants and schools closed for several weeks."
+
+- id: marriage-vote
+  year: 2021
+  month: 9
+  day: 26
+  category: votes
+  source: https://en.wikipedia.org/wiki/Same-sex_marriage_in_Switzerland
+  title:
+    fr: "Le peuple accepte le mariage pour tous"
+    de: "Das Volk sagt Ja zur Ehe für alle"
+    it: "Il popolo accetta il matrimonio per tutti"
+    en: "Voters approve marriage for all"
+  explanation:
+    fr: "Près de deux tiers des votants et tous les cantons acceptent d'ouvrir le mariage aux couples de même sexe. Les premiers mariages ont lieu l'année suivante."
+    de: "Fast zwei Drittel der Stimmenden und alle Kantone öffnen die Ehe für gleichgeschlechtliche Paare. Die ersten Trauungen finden im folgenden Jahr statt."
+    it: "Quasi due terzi dei votanti e tutti i cantoni accettano di aprire il matrimonio alle coppie dello stesso sesso. I primi matrimoni si celebrano l'anno seguente."
+    en: "Almost two thirds of voters and every canton agreed to open marriage to same-sex couples. The first weddings took place the following year."
+
+- id: credit-suisse
+  year: 2023
+  month: 3
+  day: 19
+  category: economy
+  source: https://en.wikipedia.org/wiki/Acquisition_of_Credit_Suisse_by_UBS
+  title:
+    fr: "UBS rachète Credit Suisse en un week-end"
+    de: "Die UBS übernimmt die Credit Suisse an einem Wochenende"
+    it: "UBS rileva Credit Suisse in un fine settimana"
+    en: "UBS takes over Credit Suisse in one weekend"
+  explanation:
+    fr: "Après des années de scandales et une fuite massive des clients, la deuxième banque du pays est au bord de la faillite. Sous la pression des autorités, UBS la reprend pour 3 milliards de francs."
+    de: "Nach Jahren voller Skandale und einem massiven Abfluss von Kundengeldern steht die zweitgrösste Bank des Landes vor dem Konkurs. Auf Druck der Behörden übernimmt die UBS sie für 3 Milliarden Franken."
+    it: "Dopo anni di scandali e una fuga massiccia di clienti, la seconda banca del paese è sull'orlo del fallimento. Su pressione delle autorità, UBS la rileva per 3 miliardi di franchi."
+    en: "After years of scandals and a massive outflow of client money, the country's second-largest bank was close to collapse. Under pressure from the authorities, UBS took it over for 3 billion francs."
+
+- id: womens-strike
+  year: 1991
+  month: 6
+  day: 14
+  category: politics
+  source: https://de.wikipedia.org/wiki/Frauenstreik_(1991)
+  title:
+    fr: "La grève des femmes dans toute la Suisse"
+    de: "Der landesweite Frauenstreik"
+    it: "Lo sciopero delle donne in tutta la Svizzera"
+    en: "The nationwide women's strike"
+  explanation:
+    fr: "Dix ans après l'inscription de l'égalité dans la Constitution, des centaines de milliers de femmes cessent le travail pour réclamer qu'elle devienne réelle. C'est la plus grande mobilisation depuis la grève générale de 1918."
+    de: "Zehn Jahre nachdem die Gleichstellung in die Verfassung kam, legen Hunderttausende Frauen die Arbeit nieder, damit sie Wirklichkeit wird. Es ist die grösste Mobilisierung seit dem Landesstreik von 1918."
+    it: "Dieci anni dopo l'iscrizione della parità nella Costituzione, centinaia di migliaia di donne smettono di lavorare per chiedere che diventi reale. È la più grande mobilitazione dallo sciopero generale del 1918."
+    en: "Ten years after equality was written into the constitution, hundreds of thousands of women stopped work to demand that it become real. It was the largest mobilisation since the general strike of 1918."
+
+- id: eea-vote
+  year: 1992
+  month: 12
+  day: 6
+  category: votes
+  source: https://de.wikipedia.org/wiki/Eidgen%C3%B6ssische_Abstimmung_%C3%BCber_den_Europ%C3%A4ischen_Wirtschaftsraum
+  title:
+    fr: "Le peuple refuse l'Espace économique européen"
+    de: "Das Volk lehnt den Europäischen Wirtschaftsraum ab"
+    it: "Il popolo respinge lo Spazio economico europeo"
+    en: "Voters reject the European Economic Area"
+  explanation:
+    fr: "Avec 50,3 % de non, la Suisse refuse d'entrer dans l'EEE, malgré l'avis du gouvernement. Le vote divise Romands et Alémaniques et pousse le pays vers la voie des accords bilatéraux."
+    de: "Mit 50,3 Prozent Nein lehnt die Schweiz den EWR-Beitritt ab, gegen die Empfehlung der Regierung. Die Abstimmung trennt Romandie und Deutschschweiz und führt das Land auf den bilateralen Weg."
+    it: "Con il 50,3 % di no, la Svizzera rifiuta di entrare nello SEE, contro il parere del governo. Il voto divide romandi e svizzero-tedeschi e spinge il paese verso la via bilaterale."
+    en: "With 50.3% voting no, Switzerland refused to join the EEA, against the government's advice. The vote split French and German speakers and set the country on the path of bilateral agreements."
+
+- id: bilaterals
+  year: 2000
+  month: 5
+  day: 21
+  category: votes
+  source: https://en.wikipedia.org/wiki/2000_Swiss_referendums
+  title:
+    fr: "Oui aux accords bilatéraux avec l'Union européenne"
+    de: "Ja zu den bilateralen Verträgen mit der Europäischen Union"
+    it: "Sì agli accordi bilaterali con l'Unione europea"
+    en: "Yes to the bilateral agreements with the European Union"
+  explanation:
+    fr: "Environ deux tiers des votants acceptent sept accords avec l'UE, dont la libre circulation des personnes. C'est la voie choisie après le non à l'EEE."
+    de: "Rund zwei Drittel der Stimmenden nehmen sieben Abkommen mit der EU an, darunter die Personenfreizügigkeit. Das ist der Weg, der nach dem Nein zum EWR gewählt wurde."
+    it: "Circa due terzi dei votanti accettano sette accordi con l'UE, tra cui la libera circolazione delle persone. È la via scelta dopo il no allo SEE."
+    en: "About two thirds of voters approved seven agreements with the EU, including the free movement of people. This was the path chosen after the no to the EEA."
+
+- id: united-nations
+  year: 2002
+  month: 9
+  day: 10
+  category: politics
+  source: https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1426
+  title:
+    fr: "La Suisse devient membre de l'ONU"
+    de: "Die Schweiz wird Mitglied der UNO"
+    it: "La Svizzera diventa membro dell'ONU"
+    en: "Switzerland becomes a member of the UN"
+  explanation:
+    fr: "Le peuple avait dit oui en mars, de justesse, après un net refus en 1986. Genève accueillait déjà le siège européen des Nations unies depuis des décennies."
+    de: "Das Volk hatte im März knapp Ja gesagt, nach einem klaren Nein 1986. Genf beherbergte schon seit Jahrzehnten den europäischen Sitz der Vereinten Nationen."
+    it: "Il popolo aveva detto sì a marzo, di misura, dopo un netto rifiuto nel 1986. Ginevra ospitava già da decenni la sede europea delle Nazioni Unite."
+    en: "Voters had narrowly said yes in March, after a clear no in 1986. Geneva had already been home to the UN's European headquarters for decades."
+
+- id: federer-wimbledon
+  year: 2003
+  month: 7
+  category: sport
+  source: https://en.wikipedia.org/wiki/2003_Wimbledon_Championships
+  title:
+    fr: "Roger Federer gagne son premier Wimbledon"
+    de: "Roger Federer gewinnt sein erstes Wimbledon"
+    it: "Roger Federer vince il suo primo Wimbledon"
+    en: "Roger Federer wins his first Wimbledon"
+  explanation:
+    fr: "Le Bâlois bat l'Australien Mark Philippoussis en finale et remporte son premier titre du Grand Chelem. Il gagnera Wimbledon huit fois, un record chez les hommes."
+    de: "Der Basler schlägt im Final den Australier Mark Philippoussis und holt seinen ersten Grand-Slam-Titel. Er wird Wimbledon achtmal gewinnen, ein Rekord bei den Männern."
+    it: "Il basilese batte in finale l'australiano Mark Philippoussis e conquista il suo primo titolo del Grande Slam. Vincerà Wimbledon otto volte, un record maschile."
+    en: "The Basel player beat Australia's Mark Philippoussis in the final and won his first Grand Slam title. He went on to win Wimbledon eight times, a men's record."
+
+- id: schengen-vote
+  year: 2005
+  month: 6
+  day: 5
+  category: votes
+  source: https://en.wikipedia.org/wiki/2005_Swiss_referendums
+  title:
+    fr: "Le peuple accepte d'entrer dans l'espace Schengen"
+    de: "Das Volk sagt Ja zum Schengen-Raum"
+    it: "Il popolo accetta l'ingresso nello spazio Schengen"
+    en: "Voters agree to join the Schengen Area"
+  explanation:
+    fr: "En acceptant Schengen et Dublin, la Suisse rejoint l'espace européen sans contrôles systématiques aux frontières. Le même jour, le partenariat enregistré pour les couples de même sexe est aussi voté."
+    de: "Mit dem Ja zu Schengen und Dublin tritt die Schweiz dem europäischen Raum ohne systematische Grenzkontrollen bei. Am selben Tag wird auch über die eingetragene Partnerschaft für gleichgeschlechtliche Paare abgestimmt."
+    it: "Accettando Schengen e Dublino, la Svizzera entra nello spazio europeo senza controlli sistematici alle frontiere. Lo stesso giorno si vota anche l'unione domestica registrata per le coppie dello stesso sesso."
+    en: "By approving Schengen and Dublin, Switzerland joined the European area without systematic border checks. On the same day, voters also decided on registered partnerships for same-sex couples."
+
+- id: euro-2008
+  year: 2008
+  month: 6
+  category: sport
+  source: https://en.wikipedia.org/wiki/UEFA_Euro_2008
+  title:
+    fr: "La Suisse et l'Autriche organisent l'Euro de football"
+    de: "Die Schweiz und Österreich richten die Fussball-EM aus"
+    it: "La Svizzera e l'Austria organizzano gli Europei di calcio"
+    en: "Switzerland and Austria host the European football finals"
+  explanation:
+    fr: "C'est la première fois que la Suisse accueille ce tournoi, avec des matches à Bâle, Berne, Genève et Zurich. L'Espagne gagne la finale à Vienne."
+    de: "Zum ersten Mal ist die Schweiz Gastgeberin dieses Turniers, mit Spielen in Basel, Bern, Genf und Zürich. Spanien gewinnt den Final in Wien."
+    it: "È la prima volta che la Svizzera ospita questo torneo, con partite a Basilea, Berna, Ginevra e Zurigo. La Spagna vince la finale a Vienna."
+    en: "It was the first time Switzerland hosted the tournament, with matches in Basel, Bern, Geneva and Zurich. Spain won the final in Vienna."

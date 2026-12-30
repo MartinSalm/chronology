@@ -1,0 +1,11 @@
+# kind on the PC: its own PostgreSQL, images copied in with `kind load`, entry point from cloud-provider-kind.
+namespace: chronology
+resources:
+  - ../base
+  - postgres.yaml
+  - gateway.yaml
+images:
+  - name: chronology-backend
+    newTag: 0.1.0
+  - name: chronology-frontend
+    newTag: 0.1.0

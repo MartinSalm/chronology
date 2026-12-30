@@ -1,3 +1,11 @@
+x-backend: &backend
+  build: ./backend
+  image: chronology-backend
+  environment: &backend-environment
+    DB_URL: jdbc:postgresql://postgres:5432/chronology
+    DB_USERNAME: chronology
+    DB_PASSWORD: chronology
+
 services:
   postgres:
     image: postgres:18-alpine
@@ -14,6 +22,38 @@ services:
       interval: 5s
       timeout: 3s
       retries: 10
+
+  schedule-rounds:
+    <<: *backend
+    profiles: [app]
+    environment:
+      <<: *backend-environment
+      SPRING_PROFILES_ACTIVE: schedule-rounds
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  backend:
+    <<: *backend
+    profiles: [app]
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health/readiness"]
+      interval: 5s
+      timeout: 3s
+      start_period: 30s
+      retries: 5
+    depends_on:
+      schedule-rounds:
+        condition: service_completed_successfully
+
+  frontend:
+    profiles: [app]
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8001:8080"
+    depends_on:
+      backend:
+        condition: service_healthy
 
 volumes:
   postgres-data:

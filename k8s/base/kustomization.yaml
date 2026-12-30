@@ -1,0 +1,7 @@
+# The game, wherever it runs, without its database: k8s/local adds one for kind,
+# and online the game uses the shared PostgreSQL of the portfolio server.
+resources:
+  - config.yaml
+  - backend.yaml
+  - frontend.yaml
+  - jobs.yaml

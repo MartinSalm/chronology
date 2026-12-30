@@ -1,16 +1,19 @@
 import { Component } from '@angular/core';
+import { GamePage } from './game/game-page';
 import { LanguageSelect } from './i18n/language-select';
 import { TranslatePipe } from './i18n/translate.pipe';
 
 @Component({
   selector: 'app-root',
-  imports: [LanguageSelect, TranslatePipe],
+  imports: [GamePage, LanguageSelect, TranslatePipe],
   template: `
     <header>
       <h1>{{ 'app.title' | translate }}</h1>
       <app-language-select />
     </header>
-    <main></main>
+    <main>
+      <app-game-page />
+    </main>
   `,
   styles: `
     :host {
@@ -38,6 +41,7 @@ import { TranslatePipe } from './i18n/translate.pipe';
 
     main {
       flex: 1;
+      padding-bottom: 32px;
     }
   `,
 })
