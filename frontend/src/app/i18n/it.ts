@@ -46,5 +46,6 @@ export const it: Translations = {
     player: 'Giocatore',
     tries: 'Tentativi',
     time: 'Tempo',
+    champion: 'Re o regina della lotta svizzera',
   },
 };

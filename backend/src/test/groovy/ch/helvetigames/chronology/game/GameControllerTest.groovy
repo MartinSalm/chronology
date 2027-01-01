@@ -191,6 +191,23 @@ class GameControllerTest extends IntegrationSpecification {
         leaderboard[0].nickname == "Heidi"
         leaderboard[0].tries == 1
         leaderboard[0].durationSeconds >= 0
+        leaderboard[0].lutteSuisseChampion == false
+    }
+
+    def "a Lutte suisse champion keeps the badge on the leaderboard"() {
+        given:
+        Map game = startGame()
+        submitTry(game.id, SOLUTION)
+
+        when:
+        perform(put("/api/games/${game.id}/score")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(JsonOutput.toJson([nickname: "Heidi", lutteSuisseChampion: true])))
+        List leaderboard = new JsonSlurper().parseText(
+                perform(get("/api/challenges/${TODAY}/leaderboard")).getContentAsString(StandardCharsets.UTF_8)) as List
+
+        then:
+        leaderboard[0].lutteSuisseChampion == true
     }
 
     def "today's date comes from the server"() {

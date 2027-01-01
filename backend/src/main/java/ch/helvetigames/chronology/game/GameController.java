@@ -44,7 +44,7 @@ public class GameController {
 
 	@PutMapping("/{gameId}/score")
 	public GameResponse publishScore(@PathVariable UUID gameId, @Valid @RequestBody ScoreRequest request) {
-		return GameResponse.of(gameService.publishScore(gameId, request.nickname()));
+		return GameResponse.of(gameService.publishScore(gameId, request.nickname(), request.isLutteSuisseChampion()));
 	}
 
 }

@@ -21,7 +21,18 @@ import { LeaderboardEntry } from './game-api';
         <tbody>
           @for (entry of entries(); track $index) {
             <tr>
-              <td>{{ entry.nickname }}</td>
+              <td>
+                {{ entry.nickname }}
+                @if (entry.lutteSuisseChampion) {
+                  <span
+                    class="champion"
+                    role="img"
+                    [title]="'leaderboard.champion' | translate"
+                    [attr.aria-label]="'leaderboard.champion' | translate"
+                    >🌿</span
+                  >
+                }
+              </td>
               <td class="number">
                 {{ entry.tries }}
               </td>
@@ -59,6 +70,11 @@ import { LeaderboardEntry } from './game-api';
       padding: 6px 0;
       border-top: 1px solid var(--border);
       overflow-wrap: anywhere;
+    }
+
+    .champion {
+      margin-left: 4px;
+      cursor: help;
     }
 
     .number {

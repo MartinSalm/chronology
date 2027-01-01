@@ -11,6 +11,7 @@ public class LeaderboardRepository {
 
 	private static final String BEST_GAMES_QUERY = """
 			SELECT game.nickname,
+			       game.lutte_suisse_champion,
 			       COUNT(*) AS tries,
 			       EXTRACT(EPOCH FROM MAX(game_try.tried_at) - game.started_at)::BIGINT AS duration_seconds
 			FROM game
@@ -31,6 +32,7 @@ public class LeaderboardRepository {
 		return jdbcTemplate.query(BEST_GAMES_QUERY, (row, rowNumber) -> new LeaderboardEntry(
 				row.getString("nickname"),
 				row.getInt("tries"),
-				row.getLong("duration_seconds")), roundDate, limit);
+				row.getLong("duration_seconds"),
+				row.getBoolean("lutte_suisse_champion")), roundDate, limit);
 	}
 }
