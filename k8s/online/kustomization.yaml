@@ -7,10 +7,10 @@ resources:
 images:
   - name: chronology-backend
     newName: ghcr.io/martinsalm/chronology-backend
-    newTag: 20e74faf959495361e3fcb8ae97067a761c79c8b
+    newTag: df4ab5708911336389a586c7087b57532ba3aa03
   - name: chronology-frontend
     newName: ghcr.io/martinsalm/chronology-frontend
-    newTag: 20e74faf959495361e3fcb8ae97067a761c79c8b
+    newTag: df4ab5708911336389a586c7087b57532ba3aa03
 patches:
   # The shared PostgreSQL lives in the namespace databases: the short name postgres would look in chronology.
   - target:
