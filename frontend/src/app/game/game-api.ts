@@ -35,6 +35,7 @@ export interface LeaderboardEntry {
   nickname: string;
   tries: number;
   durationSeconds: number;
+  lutteSuisseChampion: boolean;
 }
 
 @Injectable({ providedIn: 'root' })
@@ -58,10 +59,22 @@ export class GameApi {
   }
 
   publishScore(gameId: string, nickname: string): Observable<Game> {
-    return this.http.put<Game>(`api/games/${gameId}/score`, { nickname });
+    return this.http.put<Game>(`api/games/${gameId}/score`, {
+      nickname,
+      lutteSuisseChampion: isLutteSuisseChampion(),
+    });
   }
 
   leaderboard(roundDate: string): Observable<LeaderboardEntry[]> {
     return this.http.get<LeaderboardEntry[]>(`api/challenges/${roundDate}/leaderboard`);
+  }
+}
+
+// Lutte suisse runs on the same domain and stores this key when the player wins the final bout.
+function isLutteSuisseChampion(): boolean {
+  try {
+    return localStorage.getItem('lutte-suisse-crowned') === 'yes';
+  } catch {
+    return false;
   }
 }

@@ -30,20 +30,30 @@ class LeaderboardRepositoryTest extends IntegrationSpecification {
 
         expect:
         leaderboardRepository.findBest(DATE, 10) == [
-                new LeaderboardEntry("Fast", 1, 20),
-                new LeaderboardEntry("Slow", 1, 90),
-                new LeaderboardEntry("Three tries", 3, 10)]
+                new LeaderboardEntry("Fast", 1, 20, false),
+                new LeaderboardEntry("Slow", 1, 90, false),
+                new LeaderboardEntry("Three tries", 3, 10, false)]
         leaderboardRepository.findBest(DATE, 1)*.nickname() == ["Fast"]
     }
 
-    private void playGame(LocalDate date, String nickname, int tries, long durationSeconds) {
+    def "marks the players who won Lutte suisse"() {
+        given:
+        scheduleRound(DATE)
+        playGame(DATE, "Heidi", 1, 20, true)
+        playGame(DATE, "Peter", 1, 30)
+
+        expect:
+        leaderboardRepository.findBest(DATE, 10)*.lutteSuisseChampion() == [true, false]
+    }
+
+    private void playGame(LocalDate date, String nickname, int tries, long durationSeconds, boolean lutteSuisseChampion = false) {
         UUID gameId = UUID.randomUUID()
         gameRepository.create(gameId, date, START)
         (1..tries).each { number ->
             gameRepository.addTry(gameId, number, number == tries ? SOLUTION : [0, 1, 2, 3, 4], START.plusSeconds(durationSeconds))
         }
         if (nickname != null) {
-            gameRepository.saveNickname(gameId, nickname)
+            gameRepository.saveNickname(gameId, nickname, lutteSuisseChampion)
         }
     }
 
